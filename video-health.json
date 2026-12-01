@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T08:35:51.072Z",
+  "generatedAt": "2026-12-01T02:23:18.216Z",
   "status": "attention",
   "networkChecks": {
     "mode": "sources-and-items",
-    "checked": 45,
-    "reachable": 43,
-    "failed": 2,
-    "metadataEnriched": 4,
+    "checked": 43,
+    "reachable": 33,
+    "failed": 10,
+    "metadataEnriched": 10,
     "sources": {
       "checked": 10,
-      "reachable": 9,
-      "failed": 1,
+      "reachable": 6,
+      "failed": 4,
       "results": [
         {
           "sourceId": "kolektiva-media-news",
@@ -31,9 +31,10 @@
         {
           "sourceId": "andrewism",
           "url": "https://www.youtube.com/@Andrewism",
-          "ok": true,
-          "status": 200,
-          "finalUrl": "https://www.youtube.com/@Andrewism"
+          "ok": false,
+          "status": 0,
+          "unsafe": false,
+          "error": "Parse Error: Header overflow"
         },
         {
           "sourceId": "audible-anarchist",
@@ -59,9 +60,10 @@
         {
           "sourceId": "charly-d-anarchy-documentaries",
           "url": "https://www.youtube.com/@charlyd1929",
-          "ok": true,
-          "status": 200,
-          "finalUrl": "https://www.youtube.com/@charlyd1929"
+          "ok": false,
+          "status": 0,
+          "unsafe": false,
+          "error": "Parse Error: Header overflow"
         },
         {
           "sourceId": "anarchistische-gemeinschaft-video",
@@ -80,31 +82,32 @@
         {
           "sourceId": "notre-histoire-anarchism",
           "url": "https://www.youtube.com/@NotreHistoiredoc",
-          "ok": true,
-          "status": 200,
-          "finalUrl": "https://www.youtube.com/@NotreHistoiredoc"
+          "ok": false,
+          "status": 0,
+          "unsafe": false,
+          "error": "Parse Error: Header overflow"
         }
       ]
     },
     "items": {
-      "checked": 19,
-      "reachable": 18,
-      "failed": 1,
-      "embedChecked": 16,
+      "checked": 18,
+      "reachable": 12,
+      "failed": 6,
+      "embedChecked": 15,
       "results": [
         {
-          "canonicalId": "youtube:3q35h6KpjVg",
+          "canonicalId": "peertube:https://kolektiva.media:fKZkdrcCKYAsdHzDx7zcNg",
           "original": {
-            "url": "https://www.youtube.com/shorts/3q35h6KpjVg",
-            "ok": true,
-            "status": 204,
-            "finalUrl": "https://www.youtube.com/shorts/3q35h6KpjVg"
-          },
-          "embed": {
-            "url": "https://www.youtube-nocookie.com/embed/3q35h6KpjVg?rel=0",
+            "url": "https://kolektiva.media/w/fKZkdrcCKYAsdHzDx7zcNg",
             "ok": true,
             "status": 200,
-            "finalUrl": "https://www.youtube-nocookie.com/embed/3q35h6KpjVg?rel=0"
+            "finalUrl": "https://kolektiva.media/w/fKZkdrcCKYAsdHzDx7zcNg"
+          },
+          "embed": {
+            "url": "https://kolektiva.media/videos/embed/fKZkdrcCKYAsdHzDx7zcNg",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://kolektiva.media/videos/embed/fKZkdrcCKYAsdHzDx7zcNg"
           }
         },
         {
@@ -129,6 +132,131 @@
           "embed": null
         },
         {
+          "canonicalId": "youtube:efbUsgUYUCA",
+          "original": {
+            "url": "https://www.youtube.com/watch?v=efbUsgUYUCA",
+            "ok": false,
+            "status": 0,
+            "unsafe": false,
+            "error": "Parse Error: Header overflow"
+          },
+          "embed": {
+            "url": "https://www.youtube-nocookie.com/embed/efbUsgUYUCA?rel=0",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube-nocookie.com/embed/efbUsgUYUCA?rel=0"
+          }
+        },
+        {
+          "canonicalId": "youtube:AHGl9a8BcqI",
+          "original": {
+            "url": "https://www.youtube.com/watch?v=AHGl9a8BcqI",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube.com/watch?v=AHGl9a8BcqI"
+          },
+          "embed": {
+            "url": "https://www.youtube-nocookie.com/embed/AHGl9a8BcqI?rel=0",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube-nocookie.com/embed/AHGl9a8BcqI?rel=0"
+          }
+        },
+        {
+          "canonicalId": "youtube:mOlpZzlh09s",
+          "original": {
+            "url": "https://www.youtube.com/watch?v=mOlpZzlh09s",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube.com/watch?v=mOlpZzlh09s"
+          },
+          "embed": {
+            "url": "https://www.youtube-nocookie.com/embed/mOlpZzlh09s?rel=0",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube-nocookie.com/embed/mOlpZzlh09s?rel=0"
+          }
+        },
+        {
+          "canonicalId": "youtube:nrm4gj_eDGA",
+          "original": {
+            "url": "https://www.youtube.com/watch?v=nrm4gj_eDGA",
+            "ok": false,
+            "status": 0,
+            "unsafe": false,
+            "error": "Parse Error: Header overflow"
+          },
+          "embed": {
+            "url": "https://www.youtube-nocookie.com/embed/nrm4gj_eDGA?rel=0",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube-nocookie.com/embed/nrm4gj_eDGA?rel=0"
+          }
+        },
+        {
+          "canonicalId": "youtube:0uNSjlCkxwA",
+          "original": {
+            "url": "https://www.youtube.com/watch?v=0uNSjlCkxwA",
+            "ok": false,
+            "status": 0,
+            "unsafe": false,
+            "error": "Parse Error: Header overflow"
+          },
+          "embed": {
+            "url": "https://www.youtube-nocookie.com/embed/0uNSjlCkxwA?rel=0",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube-nocookie.com/embed/0uNSjlCkxwA?rel=0"
+          }
+        },
+        {
+          "canonicalId": "youtube:tDDLFpz7pjE",
+          "original": {
+            "url": "https://www.youtube.com/watch?v=tDDLFpz7pjE",
+            "ok": false,
+            "status": 0,
+            "unsafe": false,
+            "error": "Parse Error: Header overflow"
+          },
+          "embed": {
+            "url": "https://www.youtube-nocookie.com/embed/tDDLFpz7pjE?rel=0",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube-nocookie.com/embed/tDDLFpz7pjE?rel=0"
+          }
+        },
+        {
+          "canonicalId": "youtube:lrTzjaXskUU",
+          "original": {
+            "url": "https://www.youtube.com/watch?v=lrTzjaXskUU",
+            "ok": false,
+            "status": 0,
+            "unsafe": false,
+            "error": "Parse Error: Header overflow"
+          },
+          "embed": {
+            "url": "https://www.youtube-nocookie.com/embed/lrTzjaXskUU?rel=0",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube-nocookie.com/embed/lrTzjaXskUU?rel=0"
+          }
+        },
+        {
+          "canonicalId": "youtube:bgmClo2LPls",
+          "original": {
+            "url": "https://www.youtube.com/watch?v=bgmClo2LPls",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube.com/watch?v=bgmClo2LPls"
+          },
+          "embed": {
+            "url": "https://www.youtube-nocookie.com/embed/bgmClo2LPls?rel=0",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube-nocookie.com/embed/bgmClo2LPls?rel=0"
+          }
+        },
+        {
           "canonicalId": "peertube:https://kolektiva.media:3uLYDafHd5orY4CfJYX4wJ",
           "original": {
             "url": "https://kolektiva.media/w/3uLYDafHd5orY4CfJYX4wJ",
@@ -144,126 +272,6 @@
           }
         },
         {
-          "canonicalId": "youtube:efbUsgUYUCA",
-          "original": {
-            "url": "https://www.youtube.com/watch?v=efbUsgUYUCA",
-            "ok": true,
-            "status": 204,
-            "finalUrl": "https://www.youtube.com/watch?v=efbUsgUYUCA"
-          },
-          "embed": {
-            "url": "https://www.youtube-nocookie.com/embed/efbUsgUYUCA?rel=0",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube-nocookie.com/embed/efbUsgUYUCA?rel=0"
-          }
-        },
-        {
-          "canonicalId": "youtube:AHGl9a8BcqI",
-          "original": {
-            "url": "https://www.youtube.com/watch?v=AHGl9a8BcqI",
-            "ok": true,
-            "status": 204,
-            "finalUrl": "https://www.youtube.com/watch?v=AHGl9a8BcqI"
-          },
-          "embed": {
-            "url": "https://www.youtube-nocookie.com/embed/AHGl9a8BcqI?rel=0",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube-nocookie.com/embed/AHGl9a8BcqI?rel=0"
-          }
-        },
-        {
-          "canonicalId": "youtube:mOlpZzlh09s",
-          "original": {
-            "url": "https://www.youtube.com/watch?v=mOlpZzlh09s",
-            "ok": true,
-            "status": 204,
-            "finalUrl": "https://www.youtube.com/watch?v=mOlpZzlh09s"
-          },
-          "embed": {
-            "url": "https://www.youtube-nocookie.com/embed/mOlpZzlh09s?rel=0",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube-nocookie.com/embed/mOlpZzlh09s?rel=0"
-          }
-        },
-        {
-          "canonicalId": "youtube:nrm4gj_eDGA",
-          "original": {
-            "url": "https://www.youtube.com/watch?v=nrm4gj_eDGA",
-            "ok": true,
-            "status": 204,
-            "finalUrl": "https://www.youtube.com/watch?v=nrm4gj_eDGA"
-          },
-          "embed": {
-            "url": "https://www.youtube-nocookie.com/embed/nrm4gj_eDGA?rel=0",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube-nocookie.com/embed/nrm4gj_eDGA?rel=0"
-          }
-        },
-        {
-          "canonicalId": "youtube:0uNSjlCkxwA",
-          "original": {
-            "url": "https://www.youtube.com/watch?v=0uNSjlCkxwA",
-            "ok": true,
-            "status": 204,
-            "finalUrl": "https://www.youtube.com/watch?v=0uNSjlCkxwA"
-          },
-          "embed": {
-            "url": "https://www.youtube-nocookie.com/embed/0uNSjlCkxwA?rel=0",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube-nocookie.com/embed/0uNSjlCkxwA?rel=0"
-          }
-        },
-        {
-          "canonicalId": "youtube:tDDLFpz7pjE",
-          "original": {
-            "url": "https://www.youtube.com/watch?v=tDDLFpz7pjE",
-            "ok": true,
-            "status": 204,
-            "finalUrl": "https://www.youtube.com/watch?v=tDDLFpz7pjE"
-          },
-          "embed": {
-            "url": "https://www.youtube-nocookie.com/embed/tDDLFpz7pjE?rel=0",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube-nocookie.com/embed/tDDLFpz7pjE?rel=0"
-          }
-        },
-        {
-          "canonicalId": "youtube:lrTzjaXskUU",
-          "original": {
-            "url": "https://www.youtube.com/watch?v=lrTzjaXskUU",
-            "ok": true,
-            "status": 204,
-            "finalUrl": "https://www.youtube.com/watch?v=lrTzjaXskUU"
-          },
-          "embed": {
-            "url": "https://www.youtube-nocookie.com/embed/lrTzjaXskUU?rel=0",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube-nocookie.com/embed/lrTzjaXskUU?rel=0"
-          }
-        },
-        {
-          "canonicalId": "youtube:bgmClo2LPls",
-          "original": {
-            "url": "https://www.youtube.com/watch?v=bgmClo2LPls",
-            "ok": true,
-            "status": 204,
-            "finalUrl": "https://www.youtube.com/watch?v=bgmClo2LPls"
-          },
-          "embed": {
-            "url": "https://www.youtube-nocookie.com/embed/bgmClo2LPls?rel=0",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube-nocookie.com/embed/bgmClo2LPls?rel=0"
-          }
-        },
-        {
           "canonicalId": "direct:https://video.anf-news2.com/live/firat/785bfc87_20261121235745_2026-11-23-behdinan-sindar-botan-gerilaya-yja-star-sehiden-pkk-mirateya-heri-mezinin-1.mp4",
           "original": {
             "url": "https://video.anf-news2.com/live/firat/785bfc87_20261121235745_2026-11-23-behdinan-sindar-botan-gerilaya-yja-star-sehiden-pkk-mirateya-heri-mezinin-1.mp4",
@@ -272,6 +280,51 @@
             "finalUrl": "https://video.anf-news2.com/live/firat/785bfc87_20261121235745_2026-11-23-behdinan-sindar-botan-gerilaya-yja-star-sehiden-pkk-mirateya-heri-mezinin-1.mp4"
           },
           "embed": null
+        },
+        {
+          "canonicalId": "youtube:mfEYye6TNlk",
+          "original": {
+            "url": "https://www.youtube.com/watch?v=mfEYye6TNlk",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube.com/watch?v=mfEYye6TNlk"
+          },
+          "embed": {
+            "url": "https://www.youtube-nocookie.com/embed/mfEYye6TNlk?rel=0",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube-nocookie.com/embed/mfEYye6TNlk?rel=0"
+          }
+        },
+        {
+          "canonicalId": "youtube:I0UGM8zeNLw",
+          "original": {
+            "url": "https://www.youtube.com/watch?v=I0UGM8zeNLw&t=921s",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube.com/watch?v=I0UGM8zeNLw&t=921s"
+          },
+          "embed": {
+            "url": "https://www.youtube-nocookie.com/embed/I0UGM8zeNLw?rel=0",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube-nocookie.com/embed/I0UGM8zeNLw?rel=0"
+          }
+        },
+        {
+          "canonicalId": "youtube:o8Btb1sGRK0",
+          "original": {
+            "url": "https://www.youtube.com/watch?v=o8Btb1sGRK0",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube.com/watch?v=o8Btb1sGRK0"
+          },
+          "embed": {
+            "url": "https://www.youtube-nocookie.com/embed/o8Btb1sGRK0?rel=0",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube-nocookie.com/embed/o8Btb1sGRK0?rel=0"
+          }
         },
         {
           "canonicalId": "peertube:https://kolektiva.media:bo7ERtW8vXcWN8yf8M4cP7",
@@ -289,51 +342,6 @@
           }
         },
         {
-          "canonicalId": "youtube:mfEYye6TNlk",
-          "original": {
-            "url": "https://www.youtube.com/watch?v=mfEYye6TNlk",
-            "ok": true,
-            "status": 204,
-            "finalUrl": "https://www.youtube.com/watch?v=mfEYye6TNlk"
-          },
-          "embed": {
-            "url": "https://www.youtube-nocookie.com/embed/mfEYye6TNlk?rel=0",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube-nocookie.com/embed/mfEYye6TNlk?rel=0"
-          }
-        },
-        {
-          "canonicalId": "youtube:I0UGM8zeNLw",
-          "original": {
-            "url": "https://www.youtube.com/watch?v=I0UGM8zeNLw&t=921s",
-            "ok": true,
-            "status": 204,
-            "finalUrl": "https://www.youtube.com/watch?v=I0UGM8zeNLw&t=921s"
-          },
-          "embed": {
-            "url": "https://www.youtube-nocookie.com/embed/I0UGM8zeNLw?rel=0",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube-nocookie.com/embed/I0UGM8zeNLw?rel=0"
-          }
-        },
-        {
-          "canonicalId": "youtube:o8Btb1sGRK0",
-          "original": {
-            "url": "https://www.youtube.com/watch?v=o8Btb1sGRK0",
-            "ok": true,
-            "status": 204,
-            "finalUrl": "https://www.youtube.com/watch?v=o8Btb1sGRK0"
-          },
-          "embed": {
-            "url": "https://www.youtube-nocookie.com/embed/o8Btb1sGRK0?rel=0",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube-nocookie.com/embed/o8Btb1sGRK0?rel=0"
-          }
-        },
-        {
           "canonicalId": "peertube:https://kolektiva.media:n4r7oLzRUe9ZgaFoiv7s7L",
           "original": {
             "url": "https://kolektiva.media/w/n4r7oLzRUe9ZgaFoiv7s7L",
@@ -347,38 +355,23 @@
             "status": 200,
             "finalUrl": "https://kolektiva.media/videos/embed/n4r7oLzRUe9ZgaFoiv7s7L"
           }
-        },
-        {
-          "canonicalId": "peertube:https://kolektiva.media:8KkoEyQCvThpYoRZj4wdN7",
-          "original": {
-            "url": "https://kolektiva.media/w/8KkoEyQCvThpYoRZj4wdN7",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://kolektiva.media/w/8KkoEyQCvThpYoRZj4wdN7"
-          },
-          "embed": {
-            "url": "https://kolektiva.media/videos/embed/8KkoEyQCvThpYoRZj4wdN7",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://kolektiva.media/videos/embed/8KkoEyQCvThpYoRZj4wdN7"
-          }
         }
       ]
     }
   },
   "totals": {
-    "candidateCount": 22,
-    "acceptedBeforeQuota": 22,
-    "acceptedCount": 19,
+    "candidateCount": 21,
+    "acceptedBeforeQuota": 21,
+    "acceptedCount": 18,
     "duplicateCount": 0,
     "quotaRemovedCount": 3,
-    "rejectedCount": 12,
+    "rejectedCount": 10,
     "registrySources": 10
   },
   "coverage": {
     "duration": 4,
-    "thumbnails": 17,
-    "subtitlesKnown": 4,
+    "thumbnails": 16,
+    "subtitlesKnown": 10,
     "transcripts": 0
   },
   "missingMetadata": {
@@ -393,16 +386,16 @@
     "originalUrl": 0
   },
   "byPlatform": {
-    "YouTube": 12,
+    "YouTube": 11,
     "Kolektiva": 4,
     "Direct": 3
   },
   "byLanguage": {
-    "en": 8,
-    "und": 4,
+    "en": 7,
     "de": 3,
-    "fr": 2,
-    "pt": 2
+    "pt": 3,
+    "und": 3,
+    "fr": 2
   },
   "bySource": {
     "kolektiva-media-news": 4,
@@ -411,7 +404,6 @@
     "audible-anarchist": 2,
     "charly-d-anarchy-documentaries": 2,
     "anarchism-in-america-archive": 1,
-    "anarchist-federation": 1,
     "anarchistische-gemeinschaft-video": 1,
     "animal-rising": 1,
     "david-graeber-archive": 1,
@@ -420,10 +412,10 @@
   },
   "itemHealth": [
     {
-      "canonicalId": "youtube:3q35h6KpjVg",
+      "canonicalId": "peertube:https://kolektiva.media:fKZkdrcCKYAsdHzDx7zcNg",
       "originalStatus": "reachable",
       "embedStatus": "embeddable",
-      "platformStatus": "unknown",
+      "platformStatus": "OK",
       "playabilityReason": "",
       "ageDays": 0,
       "ageStatus": "current",
@@ -435,7 +427,7 @@
       "embedStatus": "not-applicable",
       "platformStatus": "unknown",
       "playabilityReason": "",
-      "ageDays": 0,
+      "ageDays": 1,
       "ageStatus": "current",
       "status": "healthy"
     },
@@ -445,29 +437,19 @@
       "embedStatus": "not-applicable",
       "platformStatus": "unknown",
       "playabilityReason": "",
-      "ageDays": 0,
+      "ageDays": 1,
       "ageStatus": "current",
       "status": "attention"
     },
     {
-      "canonicalId": "peertube:https://kolektiva.media:3uLYDafHd5orY4CfJYX4wJ",
-      "originalStatus": "reachable",
-      "embedStatus": "embeddable",
-      "platformStatus": "OK",
-      "playabilityReason": "",
-      "ageDays": 1,
-      "ageStatus": "current",
-      "status": "healthy"
-    },
-    {
       "canonicalId": "youtube:efbUsgUYUCA",
-      "originalStatus": "reachable",
+      "originalStatus": "unavailable",
       "embedStatus": "embeddable",
-      "platformStatus": "unknown",
-      "playabilityReason": "",
-      "ageDays": 13,
+      "platformStatus": "LOGIN_REQUIRED",
+      "playabilityReason": "Sign in to confirm you’re not a bot",
+      "ageDays": 14,
       "ageStatus": "current",
-      "status": "healthy"
+      "status": "attention"
     },
     {
       "canonicalId": "youtube:AHGl9a8BcqI",
@@ -491,66 +473,56 @@
     },
     {
       "canonicalId": "youtube:nrm4gj_eDGA",
-      "originalStatus": "reachable",
+      "originalStatus": "unavailable",
       "embedStatus": "embeddable",
-      "platformStatus": "unknown",
-      "playabilityReason": "",
+      "platformStatus": "LOGIN_REQUIRED",
+      "playabilityReason": "Sign in to confirm you’re not a bot",
       "ageDays": null,
       "ageStatus": "unknown",
-      "status": "healthy"
+      "status": "attention"
     },
     {
       "canonicalId": "youtube:0uNSjlCkxwA",
-      "originalStatus": "reachable",
+      "originalStatus": "unavailable",
       "embedStatus": "embeddable",
       "platformStatus": "unknown",
       "playabilityReason": "",
       "ageDays": null,
       "ageStatus": "unknown",
-      "status": "healthy"
+      "status": "attention"
     },
     {
       "canonicalId": "youtube:tDDLFpz7pjE",
-      "originalStatus": "reachable",
+      "originalStatus": "unavailable",
       "embedStatus": "embeddable",
-      "platformStatus": "unknown",
-      "playabilityReason": "",
+      "platformStatus": "LOGIN_REQUIRED",
+      "playabilityReason": "Sign in to confirm you’re not a bot",
       "ageDays": null,
       "ageStatus": "unknown",
-      "status": "healthy"
+      "status": "attention"
     },
     {
       "canonicalId": "youtube:lrTzjaXskUU",
-      "originalStatus": "reachable",
+      "originalStatus": "unavailable",
       "embedStatus": "embeddable",
-      "platformStatus": "unknown",
-      "playabilityReason": "",
+      "platformStatus": "LOGIN_REQUIRED",
+      "playabilityReason": "Sign in to confirm you’re not a bot",
       "ageDays": null,
       "ageStatus": "unknown",
-      "status": "healthy"
+      "status": "attention"
     },
     {
       "canonicalId": "youtube:bgmClo2LPls",
       "originalStatus": "reachable",
       "embedStatus": "embeddable",
-      "platformStatus": "unknown",
-      "playabilityReason": "",
+      "platformStatus": "LOGIN_REQUIRED",
+      "playabilityReason": "Private video",
       "ageDays": null,
       "ageStatus": "unknown",
-      "status": "healthy"
+      "status": "attention"
     },
     {
-      "canonicalId": "direct:https://video.anf-news2.com/live/firat/785bfc87_20261121235745_2026-11-23-behdinan-sindar-botan-gerilaya-yja-star-sehiden-pkk-mirateya-heri-mezinin-1.mp4",
-      "originalStatus": "reachable",
-      "embedStatus": "not-applicable",
-      "platformStatus": "unknown",
-      "playabilityReason": "",
-      "ageDays": 1,
-      "ageStatus": "current",
-      "status": "healthy"
-    },
-    {
-      "canonicalId": "peertube:https://kolektiva.media:bo7ERtW8vXcWN8yf8M4cP7",
+      "canonicalId": "peertube:https://kolektiva.media:3uLYDafHd5orY4CfJYX4wJ",
       "originalStatus": "reachable",
       "embedStatus": "embeddable",
       "platformStatus": "OK",
@@ -560,14 +532,24 @@
       "status": "healthy"
     },
     {
+      "canonicalId": "direct:https://video.anf-news2.com/live/firat/785bfc87_20261121235745_2026-11-23-behdinan-sindar-botan-gerilaya-yja-star-sehiden-pkk-mirateya-heri-mezinin-1.mp4",
+      "originalStatus": "reachable",
+      "embedStatus": "not-applicable",
+      "platformStatus": "unknown",
+      "playabilityReason": "",
+      "ageDays": 2,
+      "ageStatus": "current",
+      "status": "healthy"
+    },
+    {
       "canonicalId": "youtube:mfEYye6TNlk",
       "originalStatus": "reachable",
       "embedStatus": "embeddable",
-      "platformStatus": "unknown",
-      "playabilityReason": "",
+      "platformStatus": "LOGIN_REQUIRED",
+      "playabilityReason": "Sign in to confirm you’re not a bot",
       "ageDays": null,
       "ageStatus": "unknown",
-      "status": "healthy"
+      "status": "attention"
     },
     {
       "canonicalId": "youtube:I0UGM8zeNLw",
@@ -590,7 +572,7 @@
       "status": "healthy"
     },
     {
-      "canonicalId": "peertube:https://kolektiva.media:n4r7oLzRUe9ZgaFoiv7s7L",
+      "canonicalId": "peertube:https://kolektiva.media:bo7ERtW8vXcWN8yf8M4cP7",
       "originalStatus": "reachable",
       "embedStatus": "embeddable",
       "platformStatus": "OK",
@@ -600,12 +582,12 @@
       "status": "healthy"
     },
     {
-      "canonicalId": "peertube:https://kolektiva.media:8KkoEyQCvThpYoRZj4wdN7",
+      "canonicalId": "peertube:https://kolektiva.media:n4r7oLzRUe9ZgaFoiv7s7L",
       "originalStatus": "reachable",
       "embedStatus": "embeddable",
       "platformStatus": "OK",
       "playabilityReason": "",
-      "ageDays": 5,
+      "ageDays": 2,
       "ageStatus": "current",
       "status": "healthy"
     }
@@ -633,7 +615,7 @@
       "enabled": true,
       "editorialStatus": "approved-existing",
       "itemCount": 2,
-      "networkStatus": "reachable"
+      "networkStatus": "unavailable"
     },
     {
       "id": "audible-anarchist",
@@ -665,7 +647,7 @@
       "enabled": true,
       "editorialStatus": "approved-curated",
       "itemCount": 2,
-      "networkStatus": "reachable"
+      "networkStatus": "unavailable"
     },
     {
       "id": "anarchistische-gemeinschaft-video",
@@ -689,7 +671,7 @@
       "enabled": true,
       "editorialStatus": "approved-curated",
       "itemCount": 1,
-      "networkStatus": "reachable"
+      "networkStatus": "unavailable"
     }
   ]
 }
