@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T02:23:18.216Z",
+  "generatedAt": "2026-12-02T02:50:03.439Z",
   "status": "attention",
   "networkChecks": {
     "mode": "sources-and-items",
     "checked": 43,
-    "reachable": 33,
-    "failed": 10,
-    "metadataEnriched": 10,
+    "reachable": 23,
+    "failed": 20,
+    "metadataEnriched": 3,
     "sources": {
       "checked": 10,
-      "reachable": 6,
-      "failed": 4,
+      "reachable": 3,
+      "failed": 7,
       "results": [
         {
           "sourceId": "kolektiva-media-news",
@@ -39,9 +39,10 @@
         {
           "sourceId": "audible-anarchist",
           "url": "https://www.youtube.com/channel/UCaO1QA8QL99_eb0XhJI2Fyw",
-          "ok": true,
-          "status": 200,
-          "finalUrl": "https://www.youtube.com/channel/UCaO1QA8QL99_eb0XhJI2Fyw"
+          "ok": false,
+          "status": 0,
+          "unsafe": false,
+          "error": "Parse Error: Header overflow"
         },
         {
           "sourceId": "david-graeber-archive",
@@ -68,16 +69,18 @@
         {
           "sourceId": "anarchistische-gemeinschaft-video",
           "url": "https://www.youtube.com/@anarchistischeGemeinschaft",
-          "ok": true,
-          "status": 200,
-          "finalUrl": "https://www.youtube.com/@anarchistischeGemeinschaft"
+          "ok": false,
+          "status": 0,
+          "unsafe": false,
+          "error": "Parse Error: Header overflow"
         },
         {
           "sourceId": "anarchism-in-america-archive",
           "url": "https://www.youtube.com/@forthedishwasherbabylon5985",
-          "ok": true,
-          "status": 200,
-          "finalUrl": "https://www.youtube.com/@forthedishwasherbabylon5985"
+          "ok": false,
+          "status": 0,
+          "unsafe": false,
+          "error": "Parse Error: Header overflow"
         },
         {
           "sourceId": "notre-histoire-anarchism",
@@ -91,10 +94,26 @@
     },
     "items": {
       "checked": 18,
-      "reachable": 12,
-      "failed": 6,
+      "reachable": 5,
+      "failed": 13,
       "embedChecked": 15,
       "results": [
+        {
+          "canonicalId": "youtube:A1r0V4wk3rg",
+          "original": {
+            "url": "https://www.youtube.com/watch?v=A1r0V4wk3rg",
+            "ok": false,
+            "status": 0,
+            "unsafe": false,
+            "error": "Parse Error: Header overflow"
+          },
+          "embed": {
+            "url": "https://www.youtube-nocookie.com/embed/A1r0V4wk3rg?rel=0",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://www.youtube-nocookie.com/embed/A1r0V4wk3rg?rel=0"
+          }
+        },
         {
           "canonicalId": "peertube:https://kolektiva.media:fKZkdrcCKYAsdHzDx7zcNg",
           "original": {
@@ -121,17 +140,6 @@
           "embed": null
         },
         {
-          "canonicalId": "direct:https://files.catbox.moe/ecduo9.mp4",
-          "original": {
-            "url": "https://files.catbox.moe/ecduo9.mp4",
-            "ok": false,
-            "status": 0,
-            "unsafe": false,
-            "error": "socket hang up"
-          },
-          "embed": null
-        },
-        {
           "canonicalId": "youtube:efbUsgUYUCA",
           "original": {
             "url": "https://www.youtube.com/watch?v=efbUsgUYUCA",
@@ -151,9 +159,10 @@
           "canonicalId": "youtube:AHGl9a8BcqI",
           "original": {
             "url": "https://www.youtube.com/watch?v=AHGl9a8BcqI",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube.com/watch?v=AHGl9a8BcqI"
+            "ok": false,
+            "status": 0,
+            "unsafe": false,
+            "error": "Parse Error: Header overflow"
           },
           "embed": {
             "url": "https://www.youtube-nocookie.com/embed/AHGl9a8BcqI?rel=0",
@@ -166,9 +175,10 @@
           "canonicalId": "youtube:mOlpZzlh09s",
           "original": {
             "url": "https://www.youtube.com/watch?v=mOlpZzlh09s",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube.com/watch?v=mOlpZzlh09s"
+            "ok": false,
+            "status": 0,
+            "unsafe": false,
+            "error": "Parse Error: Header overflow"
           },
           "embed": {
             "url": "https://www.youtube-nocookie.com/embed/mOlpZzlh09s?rel=0",
@@ -245,9 +255,10 @@
           "canonicalId": "youtube:bgmClo2LPls",
           "original": {
             "url": "https://www.youtube.com/watch?v=bgmClo2LPls",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube.com/watch?v=bgmClo2LPls"
+            "ok": false,
+            "status": 0,
+            "unsafe": false,
+            "error": "Parse Error: Header overflow"
           },
           "embed": {
             "url": "https://www.youtube-nocookie.com/embed/bgmClo2LPls?rel=0",
@@ -257,18 +268,29 @@
           }
         },
         {
-          "canonicalId": "peertube:https://kolektiva.media:3uLYDafHd5orY4CfJYX4wJ",
+          "canonicalId": "direct:https://files.catbox.moe/ecduo9.mp4",
           "original": {
-            "url": "https://kolektiva.media/w/3uLYDafHd5orY4CfJYX4wJ",
+            "url": "https://files.catbox.moe/ecduo9.mp4",
+            "ok": false,
+            "status": 0,
+            "unsafe": false,
+            "error": "socket hang up"
+          },
+          "embed": null
+        },
+        {
+          "canonicalId": "peertube:https://kolektiva.media:n4r7oLzRUe9ZgaFoiv7s7L",
+          "original": {
+            "url": "https://kolektiva.media/w/n4r7oLzRUe9ZgaFoiv7s7L",
             "ok": true,
             "status": 200,
-            "finalUrl": "https://kolektiva.media/w/3uLYDafHd5orY4CfJYX4wJ"
+            "finalUrl": "https://kolektiva.media/w/n4r7oLzRUe9ZgaFoiv7s7L"
           },
           "embed": {
-            "url": "https://kolektiva.media/videos/embed/3uLYDafHd5orY4CfJYX4wJ",
+            "url": "https://kolektiva.media/videos/embed/n4r7oLzRUe9ZgaFoiv7s7L",
             "ok": true,
             "status": 200,
-            "finalUrl": "https://kolektiva.media/videos/embed/3uLYDafHd5orY4CfJYX4wJ"
+            "finalUrl": "https://kolektiva.media/videos/embed/n4r7oLzRUe9ZgaFoiv7s7L"
           }
         },
         {
@@ -285,9 +307,10 @@
           "canonicalId": "youtube:mfEYye6TNlk",
           "original": {
             "url": "https://www.youtube.com/watch?v=mfEYye6TNlk",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube.com/watch?v=mfEYye6TNlk"
+            "ok": false,
+            "status": 0,
+            "unsafe": false,
+            "error": "Parse Error: Header overflow"
           },
           "embed": {
             "url": "https://www.youtube-nocookie.com/embed/mfEYye6TNlk?rel=0",
@@ -300,9 +323,10 @@
           "canonicalId": "youtube:I0UGM8zeNLw",
           "original": {
             "url": "https://www.youtube.com/watch?v=I0UGM8zeNLw&t=921s",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube.com/watch?v=I0UGM8zeNLw&t=921s"
+            "ok": false,
+            "status": 0,
+            "unsafe": false,
+            "error": "Parse Error: Header overflow"
           },
           "embed": {
             "url": "https://www.youtube-nocookie.com/embed/I0UGM8zeNLw?rel=0",
@@ -315,9 +339,10 @@
           "canonicalId": "youtube:o8Btb1sGRK0",
           "original": {
             "url": "https://www.youtube.com/watch?v=o8Btb1sGRK0",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://www.youtube.com/watch?v=o8Btb1sGRK0"
+            "ok": false,
+            "status": 0,
+            "unsafe": false,
+            "error": "Parse Error: Header overflow"
           },
           "embed": {
             "url": "https://www.youtube-nocookie.com/embed/o8Btb1sGRK0?rel=0",
@@ -327,51 +352,36 @@
           }
         },
         {
-          "canonicalId": "peertube:https://kolektiva.media:bo7ERtW8vXcWN8yf8M4cP7",
+          "canonicalId": "peertube:https://kolektiva.media:8KkoEyQCvThpYoRZj4wdN7",
           "original": {
-            "url": "https://kolektiva.media/w/bo7ERtW8vXcWN8yf8M4cP7",
+            "url": "https://kolektiva.media/w/8KkoEyQCvThpYoRZj4wdN7",
             "ok": true,
             "status": 200,
-            "finalUrl": "https://kolektiva.media/w/bo7ERtW8vXcWN8yf8M4cP7"
+            "finalUrl": "https://kolektiva.media/w/8KkoEyQCvThpYoRZj4wdN7"
           },
           "embed": {
-            "url": "https://kolektiva.media/videos/embed/bo7ERtW8vXcWN8yf8M4cP7",
+            "url": "https://kolektiva.media/videos/embed/8KkoEyQCvThpYoRZj4wdN7",
             "ok": true,
             "status": 200,
-            "finalUrl": "https://kolektiva.media/videos/embed/bo7ERtW8vXcWN8yf8M4cP7"
-          }
-        },
-        {
-          "canonicalId": "peertube:https://kolektiva.media:n4r7oLzRUe9ZgaFoiv7s7L",
-          "original": {
-            "url": "https://kolektiva.media/w/n4r7oLzRUe9ZgaFoiv7s7L",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://kolektiva.media/w/n4r7oLzRUe9ZgaFoiv7s7L"
-          },
-          "embed": {
-            "url": "https://kolektiva.media/videos/embed/n4r7oLzRUe9ZgaFoiv7s7L",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://kolektiva.media/videos/embed/n4r7oLzRUe9ZgaFoiv7s7L"
+            "finalUrl": "https://kolektiva.media/videos/embed/8KkoEyQCvThpYoRZj4wdN7"
           }
         }
       ]
     }
   },
   "totals": {
-    "candidateCount": 21,
-    "acceptedBeforeQuota": 21,
+    "candidateCount": 20,
+    "acceptedBeforeQuota": 20,
     "acceptedCount": 18,
     "duplicateCount": 0,
-    "quotaRemovedCount": 3,
+    "quotaRemovedCount": 2,
     "rejectedCount": 10,
     "registrySources": 10
   },
   "coverage": {
-    "duration": 4,
+    "duration": 3,
     "thumbnails": 16,
-    "subtitlesKnown": 10,
+    "subtitlesKnown": 3,
     "transcripts": 0
   },
   "missingMetadata": {
@@ -386,38 +396,48 @@
     "originalUrl": 0
   },
   "byPlatform": {
-    "YouTube": 11,
-    "Kolektiva": 4,
-    "Direct": 3
+    "YouTube": 12,
+    "Direct": 3,
+    "Kolektiva": 3
   },
   "byLanguage": {
-    "en": 7,
+    "en": 8,
+    "und": 4,
     "de": 3,
-    "pt": 3,
-    "und": 3,
-    "fr": 2
+    "fr": 2,
+    "pt": 1
   },
   "bySource": {
-    "kolektiva-media-news": 4,
+    "kolektiva-media-news": 3,
     "andrewism": 2,
     "anf-english-kurdistan": 2,
     "audible-anarchist": 2,
     "charly-d-anarchy-documentaries": 2,
+    "kontrapolis": 2,
     "anarchism-in-america-archive": 1,
     "anarchistische-gemeinschaft-video": 1,
     "animal-rising": 1,
     "david-graeber-archive": 1,
-    "kontrapolis": 1,
     "notre-histoire-anarchism": 1
   },
   "itemHealth": [
+    {
+      "canonicalId": "youtube:A1r0V4wk3rg",
+      "originalStatus": "unavailable",
+      "embedStatus": "embeddable",
+      "platformStatus": "unknown",
+      "playabilityReason": "",
+      "ageDays": 0,
+      "ageStatus": "current",
+      "status": "attention"
+    },
     {
       "canonicalId": "peertube:https://kolektiva.media:fKZkdrcCKYAsdHzDx7zcNg",
       "originalStatus": "reachable",
       "embedStatus": "embeddable",
       "platformStatus": "OK",
       "playabilityReason": "",
-      "ageDays": 0,
+      "ageDays": 1,
       "ageStatus": "current",
       "status": "healthy"
     },
@@ -427,56 +447,46 @@
       "embedStatus": "not-applicable",
       "platformStatus": "unknown",
       "playabilityReason": "",
-      "ageDays": 1,
+      "ageDays": 2,
       "ageStatus": "current",
       "status": "healthy"
-    },
-    {
-      "canonicalId": "direct:https://files.catbox.moe/ecduo9.mp4",
-      "originalStatus": "unavailable",
-      "embedStatus": "not-applicable",
-      "platformStatus": "unknown",
-      "playabilityReason": "",
-      "ageDays": 1,
-      "ageStatus": "current",
-      "status": "attention"
     },
     {
       "canonicalId": "youtube:efbUsgUYUCA",
       "originalStatus": "unavailable",
       "embedStatus": "embeddable",
-      "platformStatus": "LOGIN_REQUIRED",
-      "playabilityReason": "Sign in to confirm you’re not a bot",
-      "ageDays": 14,
+      "platformStatus": "unknown",
+      "playabilityReason": "",
+      "ageDays": 15,
       "ageStatus": "current",
       "status": "attention"
     },
     {
       "canonicalId": "youtube:AHGl9a8BcqI",
-      "originalStatus": "reachable",
+      "originalStatus": "unavailable",
       "embedStatus": "embeddable",
       "platformStatus": "unknown",
       "playabilityReason": "",
       "ageDays": null,
       "ageStatus": "unknown",
-      "status": "healthy"
+      "status": "attention"
     },
     {
       "canonicalId": "youtube:mOlpZzlh09s",
-      "originalStatus": "reachable",
+      "originalStatus": "unavailable",
       "embedStatus": "embeddable",
       "platformStatus": "unknown",
       "playabilityReason": "",
       "ageDays": null,
       "ageStatus": "unknown",
-      "status": "healthy"
+      "status": "attention"
     },
     {
       "canonicalId": "youtube:nrm4gj_eDGA",
       "originalStatus": "unavailable",
       "embedStatus": "embeddable",
-      "platformStatus": "LOGIN_REQUIRED",
-      "playabilityReason": "Sign in to confirm you’re not a bot",
+      "platformStatus": "unknown",
+      "playabilityReason": "",
       "ageDays": null,
       "ageStatus": "unknown",
       "status": "attention"
@@ -495,8 +505,8 @@
       "canonicalId": "youtube:tDDLFpz7pjE",
       "originalStatus": "unavailable",
       "embedStatus": "embeddable",
-      "platformStatus": "LOGIN_REQUIRED",
-      "playabilityReason": "Sign in to confirm you’re not a bot",
+      "platformStatus": "unknown",
+      "playabilityReason": "",
       "ageDays": null,
       "ageStatus": "unknown",
       "status": "attention"
@@ -505,29 +515,39 @@
       "canonicalId": "youtube:lrTzjaXskUU",
       "originalStatus": "unavailable",
       "embedStatus": "embeddable",
-      "platformStatus": "LOGIN_REQUIRED",
-      "playabilityReason": "Sign in to confirm you’re not a bot",
+      "platformStatus": "unknown",
+      "playabilityReason": "",
       "ageDays": null,
       "ageStatus": "unknown",
       "status": "attention"
     },
     {
       "canonicalId": "youtube:bgmClo2LPls",
-      "originalStatus": "reachable",
+      "originalStatus": "unavailable",
       "embedStatus": "embeddable",
-      "platformStatus": "LOGIN_REQUIRED",
-      "playabilityReason": "Private video",
+      "platformStatus": "unknown",
+      "playabilityReason": "",
       "ageDays": null,
       "ageStatus": "unknown",
       "status": "attention"
     },
     {
-      "canonicalId": "peertube:https://kolektiva.media:3uLYDafHd5orY4CfJYX4wJ",
+      "canonicalId": "direct:https://files.catbox.moe/ecduo9.mp4",
+      "originalStatus": "unavailable",
+      "embedStatus": "not-applicable",
+      "platformStatus": "unknown",
+      "playabilityReason": "",
+      "ageDays": 2,
+      "ageStatus": "current",
+      "status": "attention"
+    },
+    {
+      "canonicalId": "peertube:https://kolektiva.media:n4r7oLzRUe9ZgaFoiv7s7L",
       "originalStatus": "reachable",
       "embedStatus": "embeddable",
       "platformStatus": "OK",
       "playabilityReason": "",
-      "ageDays": 1,
+      "ageDays": 3,
       "ageStatus": "current",
       "status": "healthy"
     },
@@ -537,57 +557,47 @@
       "embedStatus": "not-applicable",
       "platformStatus": "unknown",
       "playabilityReason": "",
-      "ageDays": 2,
+      "ageDays": 3,
       "ageStatus": "current",
       "status": "healthy"
     },
     {
       "canonicalId": "youtube:mfEYye6TNlk",
-      "originalStatus": "reachable",
+      "originalStatus": "unavailable",
       "embedStatus": "embeddable",
-      "platformStatus": "LOGIN_REQUIRED",
-      "playabilityReason": "Sign in to confirm you’re not a bot",
+      "platformStatus": "unknown",
+      "playabilityReason": "",
       "ageDays": null,
       "ageStatus": "unknown",
       "status": "attention"
     },
     {
       "canonicalId": "youtube:I0UGM8zeNLw",
-      "originalStatus": "reachable",
+      "originalStatus": "unavailable",
       "embedStatus": "embeddable",
       "platformStatus": "unknown",
       "playabilityReason": "",
       "ageDays": null,
       "ageStatus": "unknown",
-      "status": "healthy"
+      "status": "attention"
     },
     {
       "canonicalId": "youtube:o8Btb1sGRK0",
-      "originalStatus": "reachable",
+      "originalStatus": "unavailable",
       "embedStatus": "embeddable",
       "platformStatus": "unknown",
       "playabilityReason": "",
       "ageDays": null,
       "ageStatus": "unknown",
-      "status": "healthy"
+      "status": "attention"
     },
     {
-      "canonicalId": "peertube:https://kolektiva.media:bo7ERtW8vXcWN8yf8M4cP7",
+      "canonicalId": "peertube:https://kolektiva.media:8KkoEyQCvThpYoRZj4wdN7",
       "originalStatus": "reachable",
       "embedStatus": "embeddable",
       "platformStatus": "OK",
       "playabilityReason": "",
-      "ageDays": 1,
-      "ageStatus": "current",
-      "status": "healthy"
-    },
-    {
-      "canonicalId": "peertube:https://kolektiva.media:n4r7oLzRUe9ZgaFoiv7s7L",
-      "originalStatus": "reachable",
-      "embedStatus": "embeddable",
-      "platformStatus": "OK",
-      "playabilityReason": "",
-      "ageDays": 2,
+      "ageDays": 7,
       "ageStatus": "current",
       "status": "healthy"
     }
@@ -598,7 +608,7 @@
       "name": "Kolektiva Media",
       "enabled": true,
       "editorialStatus": "approved-existing",
-      "itemCount": 4,
+      "itemCount": 3,
       "networkStatus": "reachable"
     },
     {
@@ -623,7 +633,7 @@
       "enabled": true,
       "editorialStatus": "approved-existing",
       "itemCount": 2,
-      "networkStatus": "reachable"
+      "networkStatus": "unavailable"
     },
     {
       "id": "david-graeber-archive",
@@ -655,7 +665,7 @@
       "enabled": true,
       "editorialStatus": "approved-curated",
       "itemCount": 1,
-      "networkStatus": "reachable"
+      "networkStatus": "unavailable"
     },
     {
       "id": "anarchism-in-america-archive",
@@ -663,7 +673,7 @@
       "enabled": true,
       "editorialStatus": "approved-curated",
       "itemCount": 1,
-      "networkStatus": "reachable"
+      "networkStatus": "unavailable"
     },
     {
       "id": "notre-histoire-anarchism",
