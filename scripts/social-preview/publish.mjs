@@ -1,3 +1,4 @@
+import { appendFile } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
 import { pathToFileURL } from 'node:url';
 import { deliver, gitHubLedger } from './delivery.mjs';
@@ -36,11 +37,18 @@ export async function mastodonPublisher(token, post, request = fetch) {
 }
 
 export function selectReviewedDraft(posts, { draft, code, platform }) {
-  if (!['mastodon', 'bluesky'].includes(platform)) throw new Error('Choose a supported publishing platform.');
+  if (!['mastodon', 'bluesky', 'both'].includes(platform)) throw new Error('Choose a supported publishing platform.');
   if (!/^[1-3]$/.test(draft) || !/^[a-f0-9]{24}$/.test(code)) throw new Error('A valid draft number and review code are required.');
   const post = posts[Number(draft) - 1];
-  if (!post || reviewCode(post) !== code) throw new Error('The draft has changed. Review a fresh live-feed preview.');
+  if (!post) throw new Error('The selected draft is no longer in the live feed.');
+  if (reviewCode(post) !== code) throw new Error('The draft has changed. Review a fresh live-feed preview.');
   return post;
+}
+
+export async function pendingPlatforms(post, platform, ledger) {
+  const requested = platform === 'both' ? ['mastodon', 'bluesky'] : [platform];
+  const missing = await Promise.all(requested.map(async (name) => !await ledger.exists(`${name}/${post.id}`)));
+  return requested.filter((_, index) => missing[index]);
 }
 
 async function main() {
@@ -48,11 +56,23 @@ async function main() {
   const { WRN_DRAFT: draft, WRN_PLATFORM: platform, WRN_REVIEW_CODE: code } = process.env;
   const post = selectReviewedDraft(await loadDrafts({ feed: 'live', checkLinks: true }), { draft, code, platform });
   if (values.verify) {
-    console.log(`# Approval requested for ${platform}\n\nDraft ${draft} · \`${code}\`\n`);
+    let approval = platform;
+    if (process.env.GITHUB_ACTIONS === 'true') {
+      const pending = await pendingPlatforms(post, platform, gitHubLedger(process.env.WRN_LEDGER_READ_TOKEN));
+      approval = pending.length === 2 ? 'both' : pending[0] ?? 'none';
+      await appendFile(process.env.GITHUB_OUTPUT, `platform=${approval}\n`);
+    }
+    if (approval === 'none') {
+      console.log(`Draft ${draft} already has a durable reservation on each requested platform. No approval requested.`);
+      return;
+    }
+    console.log(`# Approval requested for ${approval}\n\nDraft ${draft} · \`${code}\`\n`);
     console.log(`    ${post.text.replaceAll('\n', '\n    ')}`);
     return;
   }
-  if (process.env.GITHUB_ACTIONS !== 'true' || process.env.GITHUB_EVENT_NAME !== 'workflow_dispatch'
+  const allowedEvent = process.env.GITHUB_EVENT_NAME === 'workflow_dispatch'
+    || (process.env.GITHUB_EVENT_NAME === 'schedule' && process.env.WRN_SCHEDULE_ENABLED === 'true');
+  if (process.env.GITHUB_ACTIONS !== 'true' || !allowedEvent || platform === 'both'
       || process.env.GITHUB_REPOSITORY !== 'Blackfront161/Revolution-News-Data'
       || process.env.GITHUB_WORKFLOW_REF !== 'Blackfront161/Revolution-News-Data/.github/workflows/social-publish.yml@refs/heads/main') {
     throw new Error('Publication requires the protected GitHub workflow on the default branch.');

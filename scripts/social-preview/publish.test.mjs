@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { BLUESKY_SCOPE, blueskyPublisher, checkBlueskySession, oauthClient } from './bluesky-oauth.mjs';
 import { apiRequests, WRN_DID } from './delivery.mjs';
-import { loadDrafts, reviewCode } from './preview.mjs';
-import { mastodonPublisher, selectReviewedDraft } from './publish.mjs';
+import { loadDrafts, prepare, reviewCode } from './preview.mjs';
+import { mastodonPublisher, pendingPlatforms, selectReviewedDraft } from './publish.mjs';
 
 const drafts = await loadDrafts();
 const post = drafts[0];
@@ -14,6 +14,22 @@ test('publish selection binds the review code to the selected post and rendered 
   assert.throws(() => selectReviewedDraft(drafts, { ...review, draft: '2' }), /draft has changed/);
   assert.throws(() => selectReviewedDraft(drafts, { ...review, platform: 'reddit' }), /supported publishing platform/);
   assert.throws(() => selectReviewedDraft([{ ...post, text: post.text + ' revised' }], review), /draft has changed/);
+});
+
+test('live-feed gaps keep the original draft number and allow approval for both platforms', async () => {
+  const selection = [
+    { original: drafts[0].original, english: 'An expired article.' },
+    { original: drafts[1].original, english: 'A still current article.' },
+  ];
+  const current = [{ link: drafts[1].original, pubDate: drafts[1].published, quelleName: 'WoMin African Alliance' }];
+  const posts = await prepare(selection, current, undefined, { allowMissing: true });
+  assert.equal(posts[0], null);
+  const valid = { draft: '2', code: reviewCode(posts[1]), platform: 'both' };
+  assert.equal(selectReviewedDraft(posts, valid), posts[1]);
+  assert.throws(() => selectReviewedDraft(posts, { ...valid, draft: '1' }), /no longer in the live feed/);
+  const key = `mastodon/${posts[1].id}`;
+  assert.deepEqual(await pendingPlatforms(posts[1], 'both', { exists: async (candidate) => candidate === key }), ['bluesky']);
+  assert.deepEqual(await pendingPlatforms(posts[1], 'both', { exists: async () => true }), []);
 });
 
 test('Mastodon uses the exact account, the live length limits, and the official status endpoint', async () => {

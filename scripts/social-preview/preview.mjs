@@ -61,7 +61,7 @@ function renderPost({ id, english, local, source, original, published, target })
   };
 }
 
-export async function prepare(selection, feed, checkTarget) {
+export async function prepare(selection, feed, checkTarget, { allowMissing = false } = {}) {
   if (!Array.isArray(feed) || !Array.isArray(selection) || selection.length < 1 || selection.length > 3) {
     throw new Error('The pilot requires a feed array and between one and three selected items.');
   }
@@ -81,6 +81,10 @@ export async function prepare(selection, feed, checkTarget) {
     if (seen.has(original)) throw new Error(`Duplicate selection for ${original}`);
     seen.add(original);
     const rows = entries.get(original) ?? [];
+    if (allowMissing && rows.length === 0) {
+      posts.push(null);
+      continue;
+    }
     if (rows.length !== 1) throw new Error(`Expected exactly one feed record for ${original}, found ${rows.length}.`);
     const [entry] = rows;
     if (typeof entry.pubDate !== 'string' || !Number.isFinite(Date.parse(entry.pubDate))) {
@@ -132,7 +136,7 @@ async function readFeed(option) {
 
 export async function loadDrafts({ feed = 'snapshot', selection, checkLinks = false } = {}) {
   const drafts = await readJson(selection ?? new URL('./selection.json', import.meta.url));
-  return prepare(drafts, await readFeed(feed), checkLinks ? checkPublicTarget : undefined);
+  return prepare(drafts, await readFeed(feed), checkLinks ? checkPublicTarget : undefined, { allowMissing: feed === 'live' });
 }
 
 export function reviewCode(post) {
@@ -152,6 +156,10 @@ async function main() {
   const posts = await loadDrafts({ feed: values.feed, selection: values.selection, checkLinks: values['check-links'] });
   console.log(`# WRN social media preview\n\nFeed mode: ${markdown(values.feed)}. Link check: ${values['check-links'] ? 'live HTTP' : 'offline'}.\n`);
   for (const [index, post] of posts.entries()) {
+    if (!post) {
+      console.log(`## Draft ${index + 1} · unavailable\n\nThis item is no longer in the live feed.\n`);
+      continue;
+    }
     console.log(`## Draft ${index + 1} · ${post.languages.join(', ')}\n`);
     console.log(`    ${post.text.replaceAll('\n', '\n    ')}\n`);
     console.log(`- Mastodon ${post.counts.mastodon}/500 · Bluesky ${post.counts.bluesky}/300 graphemes, ${post.counts.bytes}/3000 bytes`);

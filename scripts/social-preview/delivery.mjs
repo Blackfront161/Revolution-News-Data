@@ -72,7 +72,7 @@ export async function deliver(posts, ledger, publishers) {
 }
 
 export function gitHubLedger(token, request = fetch) {
-  if (!token) throw new Error('The protected GitHub job token is required for delivery.');
+  if (!token) throw new Error('A GitHub job token is required for the delivery ledger.');
   const headers = {
     Authorization: `Bearer ${token}`,
     Accept: 'application/vnd.github+json',
@@ -96,12 +96,18 @@ export function gitHubLedger(token, request = fetch) {
     });
   }
 
+  async function exists(key) {
+    const response = await read(endpoint(key));
+    if (response.status === 200) return true;
+    if (response.status === 404) return false;
+    throw new Error(`Cannot read delivery ledger (HTTP ${response.status}).`);
+  }
+
   return {
+    exists,
     async reserve(key) {
       const url = endpoint(key);
-      const existing = await read(url);
-      if (existing.status === 200) return null;
-      if (existing.status !== 404) throw new Error(`Cannot read delivery ledger (HTTP ${existing.status}).`);
+      if (await exists(key)) return null;
       const pending = await write(url, { status: 'pending' });
       if (pending.status === 201) {
         const result = await pending.json();
