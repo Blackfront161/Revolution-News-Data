@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T07:43:54.791Z",
+  "generatedAt": "2026-12-06T20:39:33.401Z",
   "status": "attention",
   "networkChecks": {
     "mode": "sources-and-items",
-    "checked": 42,
-    "reachable": 41,
+    "checked": 43,
+    "reachable": 42,
     "failed": 1,
     "metadataEnriched": 15,
     "sources": {
@@ -87,11 +87,21 @@
       ]
     },
     "items": {
-      "checked": 17,
-      "reachable": 17,
+      "checked": 18,
+      "reachable": 18,
       "failed": 0,
       "embedChecked": 15,
       "results": [
+        {
+          "canonicalId": "direct:https://argentina.indymedia.org/wp-content/uploads/2026/12/jorge-zapateros-unidos-02-diciembre-2026.mp4",
+          "original": {
+            "url": "https://argentina.indymedia.org/wp-content/uploads/2026/12/Jorge-Zapateros-Unidos-02-diciembre-2026.mp4",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://argentina.indymedia.org/wp-content/uploads/2026/12/Jorge-Zapateros-Unidos-02-diciembre-2026.mp4"
+          },
+          "embed": null
+        },
         {
           "canonicalId": "direct:https://video.anf-news2.com/live/firat/f159a3cf_20261203135810_2026-12-04-amed-nizamettin-kabais-rojin-kabais-babasi-dava-tehdit-ve-adalet-mucadelesi-1.mp4",
           "original": {
@@ -343,10 +353,10 @@
   "totals": {
     "candidateCount": 24,
     "acceptedBeforeQuota": 24,
-    "acceptedCount": 17,
+    "acceptedCount": 18,
     "duplicateCount": 0,
-    "quotaRemovedCount": 7,
-    "rejectedCount": 13,
+    "quotaRemovedCount": 6,
+    "rejectedCount": 15,
     "registrySources": 10
   },
   "coverage": {
@@ -369,13 +379,13 @@
   "byPlatform": {
     "YouTube": 11,
     "Kolektiva": 4,
-    "Direct": 2
+    "Direct": 3
   },
   "byLanguage": {
     "en": 7,
     "fr": 5,
     "de": 3,
-    "und": 2
+    "und": 3
   },
   "bySource": {
     "kolektiva-media-news": 4,
@@ -387,11 +397,12 @@
     "anarchistische-gemeinschaft-video": 1,
     "animal-rising": 1,
     "david-graeber-archive": 1,
+    "indymedia-argentina": 1,
     "notre-histoire-anarchism": 1
   },
   "itemHealth": [
     {
-      "canonicalId": "direct:https://video.anf-news2.com/live/firat/f159a3cf_20261203135810_2026-12-04-amed-nizamettin-kabais-rojin-kabais-babasi-dava-tehdit-ve-adalet-mucadelesi-1.mp4",
+      "canonicalId": "direct:https://argentina.indymedia.org/wp-content/uploads/2026/12/jorge-zapateros-unidos-02-diciembre-2026.mp4",
       "originalStatus": "reachable",
       "embedStatus": "not-applicable",
       "platformStatus": "unknown",
@@ -401,12 +412,22 @@
       "status": "healthy"
     },
     {
+      "canonicalId": "direct:https://video.anf-news2.com/live/firat/f159a3cf_20261203135810_2026-12-04-amed-nizamettin-kabais-rojin-kabais-babasi-dava-tehdit-ve-adalet-mucadelesi-1.mp4",
+      "originalStatus": "reachable",
+      "embedStatus": "not-applicable",
+      "platformStatus": "unknown",
+      "playabilityReason": "",
+      "ageDays": 1,
+      "ageStatus": "current",
+      "status": "healthy"
+    },
+    {
       "canonicalId": "peertube:https://kolektiva.media:dbtoec6fXRG4SfLHFx5coA",
       "originalStatus": "reachable",
       "embedStatus": "embeddable",
       "platformStatus": "OK",
       "playabilityReason": "",
-      "ageDays": 0,
+      "ageDays": 1,
       "ageStatus": "current",
       "status": "healthy"
     },
@@ -425,7 +446,7 @@
       "originalStatus": "reachable",
       "embedStatus": "embeddable",
       "platformStatus": "LOGIN_REQUIRED",
-      "playabilityReason": "Sign in to confirm you're human",
+      "playabilityReason": "Sign in to confirm you’re not a bot",
       "ageDays": null,
       "ageStatus": "unknown",
       "status": "attention"
@@ -496,7 +517,7 @@
       "embedStatus": "not-applicable",
       "platformStatus": "unknown",
       "playabilityReason": "",
-      "ageDays": 2,
+      "ageDays": 3,
       "ageStatus": "current",
       "status": "healthy"
     },
@@ -506,7 +527,7 @@
       "embedStatus": "embeddable",
       "platformStatus": "OK",
       "playabilityReason": "",
-      "ageDays": 0,
+      "ageDays": 1,
       "ageStatus": "current",
       "status": "healthy"
     },
@@ -546,7 +567,7 @@
       "embedStatus": "embeddable",
       "platformStatus": "OK",
       "playabilityReason": "",
-      "ageDays": 0,
+      "ageDays": 1,
       "ageStatus": "current",
       "status": "healthy"
     },
@@ -556,7 +577,7 @@
       "embedStatus": "embeddable",
       "platformStatus": "OK",
       "playabilityReason": "",
-      "ageDays": 0,
+      "ageDays": 1,
       "ageStatus": "current",
       "status": "healthy"
     }
