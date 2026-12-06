@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "version": "1.8.2",
-  "generatedAt": "2026-12-05T23:11:29.551794+00:00",
+  "generatedAt": "2026-12-06T07:18:47.323550+00:00",
   "sourceCount": 486,
   "activeSourceCount": 484,
   "knownLanguages": [
@@ -1345,7 +1345,6 @@
       "categories": [
         "Global",
         "Movement News",
-        "Theory & Strategy",
         "sources"
       ],
       "mediaType": "news",
@@ -2705,16 +2704,15 @@
       ],
       "languageSource": "explicit",
       "categories": [
-        "Global",
         "Antifascism",
-        "Squatting & Housing",
+        "Europe",
         "Anti-Rep & Prisons",
-        "Movement News",
+        "Global",
+        "Squatting & Housing",
         "Anti-Imperialism",
+        "Movement News",
         "Queer-Feminism",
-        "No War",
-        "sources",
-        "Europe"
+        "sources"
       ],
       "mediaType": "news",
       "status": "active",
@@ -3263,8 +3261,8 @@
         "Global",
         "Indigenous Struggles",
         "No War",
-        "Eco-Anarchism",
         "Labor Struggles",
+        "Eco-Anarchism",
         "Anti-Rep & Prisons",
         "sources",
         "Asia",
@@ -6419,14 +6417,16 @@
         "Global",
         "Demonstrations",
         "Movement News",
-        "Antifascism",
         "Theory & Strategy",
-        "Anti-Rep & Prisons",
         "Anticapitalism",
+        "Anti-Rep & Prisons",
         "Squatting & Housing",
+        "No Borders",
         "sources",
         "Europe",
-        "No War"
+        "No War",
+        "Antifascism",
+        "Eco-Anarchism"
       ],
       "mediaType": "news",
       "status": "active",
@@ -6912,6 +6912,7 @@
       "languageSource": "explicit",
       "categories": [
         "Global",
+        "Movement News",
         "Theory & Strategy",
         "sources",
         "Labor Struggles",
@@ -6920,8 +6921,7 @@
         "Queer-Feminism",
         "Antisexism",
         "Cyberactivism",
-        "Animal Liberation",
-        "Eco-Anarchism"
+        "Animal Liberation"
       ],
       "mediaType": "news",
       "status": "active",
@@ -7045,6 +7045,7 @@
         "Europe",
         "No Borders",
         "Labor Struggles",
+        "Movement News",
         "Animal Liberation",
         "No War",
         "Anti-Imperialism",
@@ -8277,8 +8278,8 @@
         "Antiracism",
         "No Borders",
         "Demonstrations",
-        "Labor Struggles",
         "Anti-Rep & Prisons",
+        "Labor Struggles",
         "sources"
       ],
       "mediaType": "news",
@@ -9527,10 +9528,10 @@
         "Europe",
         "Movement News",
         "Anticapitalism",
-        "Labor Struggles",
         "Queer-Feminism",
         "No Borders",
         "Antiracism",
+        "Labor Struggles",
         "Demonstrations",
         "sources"
       ],
@@ -9600,8 +9601,8 @@
       "categories": [
         "Australia & NZ",
         "Movement News",
-        "Anticapitalism",
         "Antifascism",
+        "Anticapitalism",
         "Labor Struggles",
         "Squatting & Housing",
         "Demonstrations",
@@ -9846,12 +9847,11 @@
       ],
       "languageSource": "explicit",
       "categories": [
-        "Global",
+        "Africa",
         "Anti-Imperialism",
         "Squatting & Housing",
         "Demonstrations",
         "Anticapitalism",
-        "Antiracism",
         "sources"
       ],
       "mediaType": "news",
@@ -10136,9 +10136,8 @@
       ],
       "languageSource": "explicit",
       "categories": [
-        "North America",
-        "Movement News",
         "Global",
+        "Movement News",
         "sources"
       ],
       "mediaType": "news",
@@ -11265,13 +11264,13 @@
       "languageSource": "explicit",
       "categories": [
         "Global",
-        "Antifascism",
         "Anti-Rep & Prisons",
         "Indigenous Struggles",
         "Eco-Anarchism",
         "Theory & Strategy",
         "Cyberactivism",
         "No Borders",
+        "Labor Struggles",
         "sources"
       ],
       "mediaType": "news",
@@ -11451,13 +11450,13 @@
       ],
       "languageSource": "explicit",
       "categories": [
-        "North America",
         "Global",
         "Eco-Anarchism",
         "Demonstrations",
         "Cyberactivism",
         "Squatting & Housing",
         "Labor Struggles",
+        "North America",
         "sources"
       ],
       "mediaType": "news",
@@ -11954,32 +11953,6 @@
       ]
     },
     {
-      "name": "ZNet (Global)",
-      "url": "https://znetwork.org/",
-      "canonicalUrl": "https://znetwork.org/",
-      "homepage": "https://znetwork.org/",
-      "languages": [
-        "und"
-      ],
-      "languageSource": "explicit",
-      "categories": [
-        "Global",
-        "Anticapitalism",
-        "Movement News",
-        "No Borders",
-        "sources"
-      ],
-      "mediaType": "news",
-      "status": "active",
-      "active": true,
-      "originRegion": "",
-      "originCountry": "",
-      "originCountryCode": "",
-      "origins": [
-        "source-catalog.json"
-      ]
-    },
-    {
       "name": "ZNet (International)",
       "url": "https://znetwork.org/feed/",
       "canonicalUrl": "https://znetwork.org/feed",
@@ -12000,6 +11973,31 @@
       "originCountryCode": "",
       "origins": [
         "aggregate.py"
+      ]
+    },
+    {
+      "name": "ZNet (International)",
+      "url": "https://znetwork.org/",
+      "canonicalUrl": "https://znetwork.org/",
+      "homepage": "https://znetwork.org/",
+      "languages": [
+        "und"
+      ],
+      "languageSource": "explicit",
+      "categories": [
+        "Global",
+        "Movement News",
+        "No Borders",
+        "sources"
+      ],
+      "mediaType": "news",
+      "status": "active",
+      "active": true,
+      "originRegion": "",
+      "originCountry": "",
+      "originCountryCode": "",
+      "origins": [
+        "source-catalog.json"
       ]
     },
     {
