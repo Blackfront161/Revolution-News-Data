@@ -544,6 +544,13 @@ for _wrn_source in _wrn_extra_sources_182:
             _wrn_existing[_wrn_field] = _wrn_source[_wrn_field]
 # WRN MULTILINGUAL SOURCES 1.8.2 END
 
+# WRN SPORT METADATA SOURCES START
+_wrn_sport_metadata_sources = [{'name': 'MillernTon', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://millernton.de/', 'feedUrl': 'https://millernton.de/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://millernton.de/', 'https://millernton.de/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}, {'name': 'Magischer FC', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://www.magischerfc.de/', 'feedUrl': 'https://www.magischerfc.de/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://www.magischerfc.de/', 'https://www.magischerfc.de/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}, {'name': 'Textilvergehen', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://www.textilvergehen.de/', 'feedUrl': 'https://www.textilvergehen.de/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://www.textilvergehen.de/', 'https://www.textilvergehen.de/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}, {'name': 'ballesterer', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://ballesterer.at/', 'feedUrl': 'https://ballesterer.at/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://ballesterer.at/', 'https://ballesterer.at/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}, {'name': 'sechzger.de', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://sechzger.de/', 'feedUrl': 'https://sechzger.de/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://sechzger.de/', 'https://sechzger.de/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}]
+for _sport_source in _wrn_sport_metadata_sources:
+    _sport_feeds = [row for bucket in quellen.values() if isinstance(bucket, list) for row in bucket if isinstance(row, dict)]
+    if not any(row.get("url") == _sport_source["feedUrl"] or row.get("name") == _sport_source["name"] for row in _sport_feeds):
+        quellen.setdefault("Europe", []).append({**_sport_source, "url": _sport_source["feedUrl"]})
+# WRN SPORT METADATA SOURCES END
 # WRN SOURCE EXPANSION 1.8.5 START
 _wrn_extra_sources_185 = [
     {
@@ -2473,12 +2480,15 @@ for kontinent, feeds in active_sources.items():
                 # Restricted sources bypass every body/image extraction and page scrape,
                 # including enrichment of an existing link. A feed is not a rights grant.
                 if feed.get("importMode") == "metadata-only":
+                    if feed.get("metadataNewItemsOnly") and link in archiv_dict:
+                        continue
                     admitted = metadata_article(feed, entry, kontinent)
                     if admitted is not None:
-                        admitted.update(classify_article(
-                            admitted["title"], "", admitted["categories"], kontinent,
-                            [], feed.get("originCountryCode", ""),
-                        ))
+                        if not feed.get("metadataNewItemsOnly"):
+                            admitted.update(classify_article(
+                                admitted["title"], "", admitted["categories"], kontinent,
+                                [], feed.get("originCountryCode", ""),
+                            ))
                         existed = link in archiv_dict
                         archiv_dict[link] = admitted
                         gesehene_titel.add(title_lower)
