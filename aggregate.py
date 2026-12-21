@@ -545,8 +545,8 @@ for _wrn_source in _wrn_extra_sources_182:
 # WRN MULTILINGUAL SOURCES 1.8.2 END
 
 # WRN SPORT METADATA SOURCES START
-_wrn_sport_metadata_sources = [{'name': 'MillernTon', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://millernton.de/', 'feedUrl': 'https://millernton.de/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://millernton.de/', 'https://millernton.de/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}, {'name': 'Magischer FC', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://www.magischerfc.de/', 'feedUrl': 'https://www.magischerfc.de/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://www.magischerfc.de/', 'https://www.magischerfc.de/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}, {'name': 'Textilvergehen', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://www.textilvergehen.de/', 'feedUrl': 'https://www.textilvergehen.de/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://www.textilvergehen.de/', 'https://www.textilvergehen.de/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}, {'name': 'ballesterer', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://ballesterer.at/', 'feedUrl': 'https://ballesterer.at/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://ballesterer.at/', 'https://ballesterer.at/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}, {'name': 'sechzger.de', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://sechzger.de/', 'feedUrl': 'https://sechzger.de/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://sechzger.de/', 'https://sechzger.de/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}]
-for _sport_source in _wrn_sport_metadata_sources:
+_wrn_extra_sources_sport_metadata = [{'name': 'MillernTon', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://millernton.de/', 'feedUrl': 'https://millernton.de/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://millernton.de/', 'https://millernton.de/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}, {'name': 'Magischer FC', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://www.magischerfc.de/', 'feedUrl': 'https://www.magischerfc.de/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://www.magischerfc.de/', 'https://www.magischerfc.de/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}, {'name': 'Textilvergehen', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://www.textilvergehen.de/', 'feedUrl': 'https://www.textilvergehen.de/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://www.textilvergehen.de/', 'https://www.textilvergehen.de/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}, {'name': 'ballesterer', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://ballesterer.at/', 'feedUrl': 'https://ballesterer.at/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://ballesterer.at/', 'https://ballesterer.at/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}, {'name': 'sechzger.de', 'kind': 'news', 'adapter': 'rss', 'homepage': 'https://sechzger.de/', 'feedUrl': 'https://sechzger.de/feed/', 'languages': ['de'], 'languageSource': 'publisher-rss', 'categories': ['Europe', 'Sports'], 'status': 'approved', 'action': 'add', 'importMode': 'metadata-only', 'sourceType': 'Sport und Fankultur; keine pauschale politische Einordnung', 'rightsReview': 'Nur Überschrift, Datum, Quelle und Originalverweis; keine Volltext-, Bild- oder Audiofreigabe.', 'reviewEvidence': ['https://sechzger.de/', 'https://sechzger.de/feed/'], 'metadataExcludeAudio': True, 'metadataNewItemsOnly': True}]
+for _sport_source in _wrn_extra_sources_sport_metadata:
     _sport_feeds = [row for bucket in quellen.values() if isinstance(bucket, list) for row in bucket if isinstance(row, dict)]
     if not any(row.get("url") == _sport_source["feedUrl"] or row.get("name") == _sport_source["name"] for row in _sport_feeds):
         quellen.setdefault("Europe", []).append({**_sport_source, "url": _sport_source["feedUrl"]})
@@ -1102,6 +1102,7 @@ COUNTRY_PRIMARY_REGIONS = {
     "TR": "Europe", "UA": "Europe",
 }
 TOPIC_CATEGORY_PATTERNS = {
+    "Sports": [],
     "Labor Struggles": (
         r"\bstrike\b", r"\bstrikers?\b", r"\bworkers?\b", r"\btrade union\b",
         r"\blabou?r\b", r"\bunionis", r"\bstreik", r"\barbeiter", r"\bgewerkschaft",
@@ -1454,6 +1455,16 @@ def classify_article(
         for category in (configured if isinstance(configured, list) else [configured])
         if safe_text(category)
     ]
+    if (configured_list == ["Europe", "Sports"]
+            and safe_text(content) == "Überschrift und Originalverweis. Den Beitrag auf der Originalseite lesen."):
+        return {
+            "categories": ["Europe", "Sports"], "primaryRegion": "Europe",
+            "primaryTopic": "Sports", "secondaryTopics": [],
+            "classificationConfidence": 0.4,
+            "classificationMethod": "source-metadata-only",
+            "topicScores": {"Sports": 0.0}, "editorialReview": True,
+            "editorialReviewReasons": ["headline-only metadata record"],
+        }
     configured_regions = [
         category for category in configured_list
         if category in REGION_CATEGORIES
@@ -1482,6 +1493,8 @@ def classify_article(
         primary,
         source_tags,
     )
+    # Sports is a reviewed metadata profile, never a generic content-scoring prior.
+    scores.pop("Sports", None)
     ranked = sorted(scores.items(), key=lambda item: (-item[1], item[0]))
     best_score = ranked[0][1] if ranked else 0.0
     matched_topics = [
@@ -1591,6 +1604,38 @@ def repair_overbroad_archive_categories(article):
     article = repair_reviewed_article_metadata(article)
     if article.get("kontinent") == "Radar":
         return article
+    # Repair only the five restricted headline records downgraded by the old classifier.
+    sport_hosts = {
+        "MillernTon": "millernton.de", "Magischer FC": "www.magischerfc.de",
+        "Textilvergehen": "www.textilvergehen.de", "ballesterer": "ballesterer.at",
+        "sechzger.de": "sechzger.de",
+    }
+    expected_host = sport_hosts.get(article.get("quelleName"))
+    if (expected_host and article.get("importMode") == "metadata-only"
+            and article.get("kontinent") == "Europe"
+            and article.get("primaryRegion") == "Europe"
+            and article.get("primaryTopic") == "Movement News"
+            and article.get("categories") == ["Europe", "Movement News"]
+            and article.get("content") == "Überschrift und Originalverweis. Den Beitrag auf der Originalseite lesen."
+            and article.get("contentComplete") is False
+            and article.get("author") == article.get("quelleName")
+            and not article.get("image") and not article.get("images")):
+        try:
+            parsed = urlparse(article.get("link", ""))
+            parsed.port
+            verified_host = (parsed.scheme == "https" and parsed.hostname == expected_host
+                             and not parsed.username and not parsed.password)
+        except (TypeError, ValueError):
+            verified_host = False
+        if verified_host:
+            article.update({
+                "categories": ["Europe", "Sports"], "primaryTopic": "Sports",
+                "secondaryTopics": [], "classificationConfidence": 0.4,
+                "classificationMethod": "source-metadata-only",
+                "editorialReview": True,
+                "editorialReviewReasons": ["headline-only metadata record"],
+            })
+            return article
     current = article.get("categories", [article.get("kontinent", "Global")])
     current = current if isinstance(current, list) else [current]
     topic_count = sum(
