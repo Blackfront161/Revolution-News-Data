@@ -1,7 +1,7 @@
 import { buildAtprotoLoopbackClientMetadata, NodeOAuthClient, requestLocalLock } from '@atproto/oauth-client-node';
-import { WRN_DID } from './delivery.mjs';
+import { BLUESKY_HANDLE, WRN_DID } from './delivery.mjs';
 
-export const BLUESKY_HANDLE = 'wrnblackfront.bsky.social';
+export { BLUESKY_HANDLE };
 export const BLUESKY_SCOPE = 'atproto repo:app.bsky.feed.post?action=create';
 
 function memoryStore(values) {

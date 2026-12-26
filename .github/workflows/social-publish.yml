@@ -31,7 +31,8 @@ jobs:
   review:
     if: >-
       github.repository == 'Blackfront161/Revolution-News-Data' && github.ref == 'refs/heads/main' &&
-      (github.event_name == 'workflow_dispatch' || vars.WRN_SOCIAL_SCHEDULE_ENABLED == 'true')
+      (github.event_name == 'workflow_dispatch' ||
+       (vars.WRN_SOCIAL_SCHEDULE_ENABLED == 'true' && vars.WRN_SOCIAL_DIGEST_ENABLED != 'true'))
     runs-on: ubuntu-latest
     timeout-minutes: 4
     outputs:

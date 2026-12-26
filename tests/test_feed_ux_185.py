@@ -17,7 +17,7 @@ TOPICS = {
     "Anticolonialism", "Anti-Imperialism", "Squatting & Housing",
     "Demonstrations", "Anti-Rep & Prisons", "Cyberactivism", "No War",
     "Animal Liberation", "Eco-Anarchism", "Indigenous Struggles",
-    "Radical Health & Disability", "Libraries", "Movement News",
+    "Radical Health & Disability", "Libraries", "Movement News", "Sports",
 }
 
 news = json.loads((ROOT / "news.json").read_text(encoding="utf-8"))
