@@ -1,5 +1,6 @@
 const COLLECTION = 'app.bsky.feed.post';
 export const WRN_DID = 'did:plc:ppichy3vtbmvwgbapqvouc6i';
+export const BLUESKY_HANDLE = 'wrnblackfront.bsky.social';
 const TID_ALPHABET = '234567abcdefghijklmnopqrstuvwxyz';
 const LEDGER_BRANCH = 'wrn-social-delivery';
 const CONTENTS = 'https://api.github.com/repos/Blackfront161/Revolution-News-Data/contents/';
@@ -103,12 +104,64 @@ export function gitHubLedger(token, request = fetch) {
     throw new Error(`Cannot read delivery ledger (HTTP ${response.status}).`);
   }
 
+  async function deliveryRecord(key) {
+    const response = await read(endpoint(key));
+    if (response.status === 404) return null;
+    if (!response.ok) throw new Error(`Cannot read delivery record (HTTP ${response.status}).`);
+    const { content } = await response.json();
+    const record = JSON.parse(Buffer.from(content, 'base64').toString('utf8'));
+    if (!['pending', 'sent'].includes(record.status)) throw new Error('Invalid delivery status.');
+    return record;
+  }
+
+  function slotEndpoint(platform, slot) {
+    if (!/^(mastodon|bluesky)$/.test(platform) || !/^\d{4}-\d{2}-\d{2}\/[1-4]$/.test(slot)) {
+      throw new Error('Invalid delivery slot.');
+    }
+    return `${CONTENTS}slots/${platform}/${slot}.json`;
+  }
+
+  function headlineEndpoint(platform, headlineId) {
+    if (!/^(mastodon|bluesky)$/.test(platform) || !/^[a-f0-9]{64}$/.test(headlineId)) {
+      throw new Error('Invalid delivery headline.');
+    }
+    return `${CONTENTS}headlines/${platform}/${headlineId}.json`;
+  }
+
+  async function binding(url) {
+    const response = await read(url);
+    if (response.status === 404) return null;
+    if (!response.ok) throw new Error(`Cannot read delivery binding (HTTP ${response.status}).`);
+    const { content } = await response.json();
+    const { postId } = JSON.parse(Buffer.from(content, 'base64').toString('utf8'));
+    if (!/^[a-f0-9]{64}$/.test(postId)) throw new Error('Invalid post ID in delivery binding.');
+    return postId;
+  }
+
+  async function claim(url, postId) {
+    if (!/^[a-f0-9]{64}$/.test(postId)) throw new Error('Invalid post ID for delivery binding.');
+    const previous = await binding(url);
+    if (previous) return previous === postId;
+    const response = await write(url, { status: 'binding reserved', postId });
+    if (response.status === 201) return true;
+    if ([409, 422].includes(response.status)) {
+      const claimed = await binding(url);
+      if (claimed) return claimed === postId;
+    }
+    throw new Error(`Cannot reserve delivery binding (HTTP ${response.status}).`);
+  }
+
   return {
     exists,
+    deliveryRecord,
+    slotPost: (platform, slot) => binding(slotEndpoint(platform, slot)),
+    claimSlot: (platform, slot, postId) => claim(slotEndpoint(platform, slot), postId),
+    headlinePost: (platform, headlineId) => binding(headlineEndpoint(platform, headlineId)),
+    claimHeadline: (platform, headlineId, postId) => claim(headlineEndpoint(platform, headlineId), postId),
     async reserve(key) {
       const url = endpoint(key);
       if (await exists(key)) return null;
-      const pending = await write(url, { status: 'pending' });
+      const pending = await write(url, { status: 'pending', attemptedAt: new Date().toISOString() });
       if (pending.status === 201) {
         const result = await pending.json();
         if (result?.content?.sha) return result.content.sha;
@@ -117,7 +170,7 @@ export function gitHubLedger(token, request = fetch) {
       throw new Error(`Cannot reserve delivery (HTTP ${pending.status}).`);
     },
     async confirm(key, sha, receipt) {
-      const result = await write(endpoint(key), { status: 'sent', receipt }, sha);
+      const result = await write(endpoint(key), { status: 'sent', receipt, attemptedAt: new Date().toISOString() }, sha);
       if (result.status !== 200) throw new Error(`Cannot confirm delivery (HTTP ${result.status}).`);
     },
   };

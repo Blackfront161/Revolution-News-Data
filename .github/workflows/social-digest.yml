@@ -1,0 +1,81 @@
+name: WRN Daily Social Digest
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Preview or use the current regular delivery slot
+        type: choice
+        options: [preview, publish]
+        default: preview
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'preview'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit --no-fund --prefix scripts/social-preview
+      - run: node scripts/social-preview/digest.mjs --preview
+
+  publish:
+    if: >-
+      github.repository == 'Blackfront161/Revolution-News-Data' && github.ref == 'refs/heads/main' &&
+      vars.WRN_SOCIAL_DIGEST_ENABLED == 'true' &&
+      (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.mode == 'publish'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: wrn-social-digest-delivery
+      cancel-in-progress: false
+    environment: wrn-social-digest
+    permissions:
+      actions: read
+      contents: write
+    env:
+      WRN_DIGEST_ENABLED: ${{ vars.WRN_SOCIAL_DIGEST_ENABLED }}
+      WRN_DIGEST_PLATFORMS: ${{ vars.WRN_SOCIAL_DIGEST_PLATFORMS }}
+      WRN_DIGEST_MODE: ${{ inputs.mode }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit --no-fund --prefix scripts/social-preview
+      - name: Validate the platform settings
+        id: platforms
+        run: |
+          node --input-type=module <<'JS'
+          import { appendFile } from 'node:fs/promises';
+          import { configuredPlatforms } from './scripts/social-preview/digest.mjs';
+          const platforms = configuredPlatforms(process.env.WRN_DIGEST_PLATFORMS);
+          await appendFile(process.env.GITHUB_OUTPUT, platforms.map((name) => name + '=true\n').join(''));
+          JS
+      - name: Publish the next Mastodon headline
+        if: steps.platforms.outputs.mastodon == 'true'
+        env:
+          WRN_PLATFORM: mastodon
+          WRN_MASTODON_TOKEN: ${{ secrets.WRN_MASTODON_TOKEN }}
+          WRN_LEDGER_TOKEN: ${{ github.token }}
+        run: node scripts/social-preview/digest.mjs
+      - name: Publish the next Bluesky headline
+        if: ${{ !cancelled() && steps.platforms.outputs.bluesky == 'true' }}
+        env:
+          WRN_PLATFORM: bluesky
+          WRN_BLUESKY_APP_PASSWORD: ${{ secrets.WRN_BLUESKY_APP_PASSWORD }}
+          WRN_LEDGER_TOKEN: ${{ github.token }}
+        run: node scripts/social-preview/digest.mjs

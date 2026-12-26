@@ -40,7 +40,7 @@ function wrnTarget(target) {
   return { url: url.href, marker: editorialLine(target.marker, 'Target marker') };
 }
 
-function renderPost({ id, english, local, source, original, published, target }) {
+export function renderPost({ id, english, local, source, original, published, target }) {
   const body = [english, local?.text, `Source: ${source}`].filter(Boolean).join('\n\n');
   const prefix = `${body}\n\n`;
   const text = prefix + target.url;
@@ -126,7 +126,7 @@ export async function checkPublicTarget(target, request = fetch) {
 
 const readJson = async (file) => JSON.parse(await readFile(file, 'utf8'));
 
-async function readFeed(option) {
+export async function readFeed(option) {
   if (option === 'snapshot') return readJson(new URL('./feed-sample.json', import.meta.url));
   if (option !== 'live') return readJson(option);
   const response = await fetch(PUBLIC_FEED, { redirect: 'error', signal: AbortSignal.timeout(15000) });
