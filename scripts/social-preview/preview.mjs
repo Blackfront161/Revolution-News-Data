@@ -2,6 +2,7 @@ import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
 import { pathToFileURL } from 'node:url';
+import { setTimeout as wait } from 'node:timers/promises';
 
 export const HOME = 'https://solinaridao.com/';
 const PUBLIC_FEED = 'https://blackfront161.github.io/Revolution-News-Data/news-feed.json';
@@ -113,15 +114,52 @@ export async function prepare(selection, feed, checkTarget, { allowMissing = fal
   return posts;
 }
 
-export async function checkPublicTarget(target, request = fetch) {
+async function inspectPublicTarget(target, request) {
+  const options = {
+    redirect: 'manual', signal: AbortSignal.timeout(8000),
+    headers: { Accept: 'text/html,application/xhtml+xml', 'User-Agent': 'WRN-Social-Link-Check/1.0 (+https://solinaridao.com/)' },
+  };
+  const canonicalHomes = [HOME, 'https://www.solinaridao.com/'];
   try {
-    const response = await request(target.url, { redirect: 'manual', signal: AbortSignal.timeout(8000) });
-    if (!response.ok || !response.headers.get('content-type')?.includes('text/html')) return false;
+    let response = await request(target.url, options);
+    if (response.status >= 300 && response.status < 400 && target.url === HOME) {
+      const location = response.headers.get('location');
+      const next = location ? new URL(location, target.url).href : '';
+      if (next !== target.url && canonicalHomes.includes(next)) {
+        await response.body?.cancel();
+        response = await request(next, options);
+      }
+    }
+    if (!response.ok) {
+      await response.body?.cancel();
+      const challenge = response.headers.get('cf-mitigated') === 'challenge';
+      return { ok: false, reason: `HTTP ${response.status}${challenge ? ' (Cloudflare challenge)' : ''}`,
+        retryable: response.status >= 500 || [408, 425, 429].includes(response.status) };
+    }
+    if (!/^(?:text\/html|application\/xhtml\+xml)(?:;|$)/i.test(response.headers.get('content-type') ?? '')) {
+      await response.body?.cancel();
+      return { ok: false, reason: 'response did not declare HTML' };
+    }
     const html = await response.text();
-    return target.marker ? html.includes(target.marker) : /<title>[^<]*World Revolution News/i.test(html);
-  } catch {
-    return false;
+    const ok = target.marker ? html.includes(target.marker) : /<title\b[^>]*>[^<]*World Revolution News/i.test(html);
+    return { ok, reason: ok ? undefined : 'expected page marker was absent' };
+  } catch (error) {
+    const networkCode = error.cause?.code;
+    const detail = /^[A-Z_0-9]+$/.test(networkCode ?? '') ? ` (${networkCode})` : '';
+    return { ok: false, reason: `network or timeout error${detail}`, retryable: true };
   }
+}
+
+export async function checkPublicTarget(target, request = fetch, pause = wait) {
+  const delays = [0, 1200, 2400];
+  for (const delay of delays) {
+    if (delay) await pause(delay);
+    const result = await inspectPublicTarget(target, request);
+    if (result.ok) return true;
+    if (target.url === HOME && request === fetch) console.error(`WRN homepage check: ${result.reason}.`);
+    if (!result.retryable || target.url !== HOME) break;
+  }
+  return false;
 }
 
 const readJson = async (file) => JSON.parse(await readFile(file, 'utf8'));
@@ -136,7 +174,13 @@ export async function readFeed(option) {
 
 export async function loadDrafts({ feed = 'snapshot', selection, checkLinks = false } = {}) {
   const drafts = await readJson(selection ?? new URL('./selection.json', import.meta.url));
-  return prepare(drafts, await readFeed(feed), checkLinks ? checkPublicTarget : undefined, { allowMissing: feed === 'live' });
+  const checks = new Map();
+  const verify = (target) => {
+    const key = JSON.stringify([target.url, target.marker]);
+    if (!checks.has(key)) checks.set(key, checkPublicTarget(target));
+    return checks.get(key);
+  };
+  return prepare(drafts, await readFeed(feed), checkLinks ? verify : undefined, { allowMissing: feed === 'live' });
 }
 
 export function reviewCode(post) {

@@ -37,6 +37,22 @@ test('uses a verified specific page and falls back to the homepage for a false 2
   await assert.rejects(prepare([draft], feed, () => false), /homepage could not be verified/);
 });
 
+test('retries transient homepage errors and only follows a first-party canonical redirect', async () => {
+  const calls = [];
+  const waits = [];
+  const request = async (url) => {
+    calls.push(url);
+    if (calls.length === 1) return new Response(null, { status: 503 });
+    if (calls.length === 2) return Response.redirect('https://www.solinaridao.com/');
+    return new Response('<title>World Revolution News</title>', { headers: { 'content-type': 'text/html' } });
+  };
+  assert.equal(await checkPublicTarget({ url: HOME }, request, async (time) => { waits.push(time); }), true);
+  assert.deepEqual(calls, [HOME, HOME, 'https://www.solinaridao.com/']);
+  assert.deepEqual(waits, [1200]);
+  const foreign = async () => Response.redirect('https://example.com/');
+  assert.equal(await checkPublicTarget({ url: HOME }, foreign), false);
+});
+
 test('rejects oversized drafts, missing matches, and duplicates with alternate tracking URLs', async () => {
   const draft = selection[1];
   await assert.rejects(prepare([{ ...draft, english: '👩🏾‍💻'.repeat(300) }], feed), /exceeds a post limit/);
