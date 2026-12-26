@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T13:19:40.954Z",
+  "generatedAt": "2026-12-26T21:59:12.336Z",
   "status": "attention",
   "networkChecks": {
     "mode": "sources-and-items",
-    "checked": 39,
-    "reachable": 38,
+    "checked": 40,
+    "reachable": 39,
     "failed": 1,
     "metadataEnriched": 14,
     "sources": {
@@ -87,11 +87,21 @@
       ]
     },
     "items": {
-      "checked": 15,
-      "reachable": 15,
+      "checked": 16,
+      "reachable": 16,
       "failed": 0,
       "embedChecked": 14,
       "results": [
+        {
+          "canonicalId": "direct:https://video.anf-news2.com/live/firat/8213e156_20261224192904_2026-12-25-haber-merkezi-yagmur-kavlak-chd-uyes%c4%b1-avukat-turkiyede-teror-sucu-iddiasi-1.mp4",
+          "original": {
+            "url": "https://video.anf-news2.com/live/firat/8213e156_20261224192904_2026-12-25-haber-merkezi-yagmur-kavlak-chd-uyes%C4%B1-avukat-turkiyede-teror-sucu-iddiasi-1.mp4",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://video.anf-news2.com/live/firat/8213e156_20261224192904_2026-12-25-haber-merkezi-yagmur-kavlak-chd-uyes%C4%B1-avukat-turkiyede-teror-sucu-iddiasi-1.mp4"
+          },
+          "embed": null
+        },
         {
           "canonicalId": "peertube:https://kolektiva.media:84MbHLhJHCkkic8H33VxxR",
           "original": {
@@ -106,16 +116,6 @@
             "status": 200,
             "finalUrl": "https://kolektiva.media/videos/embed/84MbHLhJHCkkic8H33VxxR"
           }
-        },
-        {
-          "canonicalId": "direct:https://video.anf-news2.com/live/firat/08528809_20261223113800_2026-12-23-ankara-aysegul-dogan-dem-parti-sozcusu-basin-toplantisi-konusma-1.mp4",
-          "original": {
-            "url": "https://video.anf-news2.com/live/firat/08528809_20261223113800_2026-12-23-ankara-aysegul-dogan-dem-parti-sozcusu-basin-toplantisi-konusma-1.mp4",
-            "ok": true,
-            "status": 200,
-            "finalUrl": "https://video.anf-news2.com/live/firat/08528809_20261223113800_2026-12-23-ankara-aysegul-dogan-dem-parti-sozcusu-basin-toplantisi-konusma-1.mp4"
-          },
-          "embed": null
         },
         {
           "canonicalId": "youtube:AHGl9a8BcqI",
@@ -223,6 +223,16 @@
           }
         },
         {
+          "canonicalId": "direct:https://video.anf-news2.com/live/firat/08528809_20261223113800_2026-12-23-ankara-aysegul-dogan-dem-parti-sozcusu-basin-toplantisi-konusma-1.mp4",
+          "original": {
+            "url": "https://video.anf-news2.com/live/firat/08528809_20261223113800_2026-12-23-ankara-aysegul-dogan-dem-parti-sozcusu-basin-toplantisi-konusma-1.mp4",
+            "ok": true,
+            "status": 200,
+            "finalUrl": "https://video.anf-news2.com/live/firat/08528809_20261223113800_2026-12-23-ankara-aysegul-dogan-dem-parti-sozcusu-basin-toplantisi-konusma-1.mp4"
+          },
+          "embed": null
+        },
+        {
           "canonicalId": "peertube:https://kolektiva.media:wq9RxFZzDh2VpmdZi4jQTg",
           "original": {
             "url": "https://kolektiva.media/w/wq9RxFZzDh2VpmdZi4jQTg",
@@ -316,9 +326,9 @@
     }
   },
   "totals": {
-    "candidateCount": 20,
-    "acceptedBeforeQuota": 20,
-    "acceptedCount": 15,
+    "candidateCount": 21,
+    "acceptedBeforeQuota": 21,
+    "acceptedCount": 16,
     "duplicateCount": 0,
     "quotaRemovedCount": 5,
     "rejectedCount": 13,
@@ -344,27 +354,37 @@
   "byPlatform": {
     "YouTube": 10,
     "Kolektiva": 4,
-    "Direct": 1
+    "Direct": 2
   },
   "byLanguage": {
     "en": 8,
     "de": 3,
     "fr": 2,
-    "tl": 1,
-    "und": 1
+    "und": 2,
+    "tl": 1
   },
   "bySource": {
     "kolektiva-media-news": 4,
     "andrewism": 2,
+    "anf-english-kurdistan": 2,
     "audible-anarchist": 2,
     "charly-d-anarchy-documentaries": 2,
     "anarchism-in-america-archive": 1,
     "anarchistische-gemeinschaft-video": 1,
-    "anf-english-kurdistan": 1,
     "david-graeber-archive": 1,
     "notre-histoire-anarchism": 1
   },
   "itemHealth": [
+    {
+      "canonicalId": "direct:https://video.anf-news2.com/live/firat/8213e156_20261224192904_2026-12-25-haber-merkezi-yagmur-kavlak-chd-uyes%c4%b1-avukat-turkiyede-teror-sucu-iddiasi-1.mp4",
+      "originalStatus": "reachable",
+      "embedStatus": "not-applicable",
+      "platformStatus": "unknown",
+      "playabilityReason": "",
+      "ageDays": 0,
+      "ageStatus": "current",
+      "status": "healthy"
+    },
     {
       "canonicalId": "peertube:https://kolektiva.media:84MbHLhJHCkkic8H33VxxR",
       "originalStatus": "reachable",
@@ -372,16 +392,6 @@
       "platformStatus": "OK",
       "playabilityReason": "",
       "ageDays": 0,
-      "ageStatus": "current",
-      "status": "healthy"
-    },
-    {
-      "canonicalId": "direct:https://video.anf-news2.com/live/firat/08528809_20261223113800_2026-12-23-ankara-aysegul-dogan-dem-parti-sozcusu-basin-toplantisi-konusma-1.mp4",
-      "originalStatus": "reachable",
-      "embedStatus": "not-applicable",
-      "platformStatus": "unknown",
-      "playabilityReason": "",
-      "ageDays": 2,
       "ageStatus": "current",
       "status": "healthy"
     },
@@ -454,6 +464,16 @@
       "ageDays": null,
       "ageStatus": "unknown",
       "status": "attention"
+    },
+    {
+      "canonicalId": "direct:https://video.anf-news2.com/live/firat/08528809_20261223113800_2026-12-23-ankara-aysegul-dogan-dem-parti-sozcusu-basin-toplantisi-konusma-1.mp4",
+      "originalStatus": "reachable",
+      "embedStatus": "not-applicable",
+      "platformStatus": "unknown",
+      "playabilityReason": "",
+      "ageDays": 3,
+      "ageStatus": "current",
+      "status": "healthy"
     },
     {
       "canonicalId": "peertube:https://kolektiva.media:wq9RxFZzDh2VpmdZi4jQTg",
