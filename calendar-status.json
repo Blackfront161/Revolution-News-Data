@@ -4,74 +4,66 @@
   "authoritativeCompleteSnapshot": false,
   "minimumEventSchemaVersion": 2,
   "legacyUpcomingPolicy": "quarantine-v1",
-  "generatedAt": "2026-12-29T13:43:10.485191Z",
-  "revision": "85ba9462168d5bdae770d82dee8afdf633054320f9318aeb7aba8d1e3117cdfb",
+  "generatedAt": "2026-12-29T20:52:24.179867Z",
+  "revision": "367866bb5d596ba65aad33fd58af74d30d6e51d68bdec00a9e567ddd60c97e51",
   "state": "partial",
   "sources": [
     {
       "sourceId": "gancio:agenda.arree.bzh",
       "url": "https://agenda.arree.bzh",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:14.620890Z",
+      "checkedAt": "2026-12-29T20:52:29.860054Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://agenda.arree.bzh/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://agenda.arree.bzh/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://agenda.arree.bzh/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://agenda.arree.bzh/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:14.620890Z",
-          "bytes": 6292,
-          "sha256": "5552a2a76d398c8c37cea86a2f9ecb86b66f48a4be4422da9702af01232a48c5"
+          "checkedAt": "2026-12-29T20:52:29.860054Z",
+          "bytes": 5835,
+          "sha256": "9aaba6a5050e95c877f77cd405d0799e04b5facde7aca7c6d87999c1890f86f2"
         }
       ],
-      "rawCount": 13
+      "rawCount": 12
     },
     {
       "sourceId": "gancio:agenda.henares.org",
       "url": "https://agenda.henares.org",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:14.321594Z",
+      "checkedAt": "2026-12-29T20:52:29.404359Z",
       "state": "partial",
       "rejected": [
         {
-          "nativeId": 239,
-          "reason": "long-range-needs-occurrence-review"
-        },
-        {
           "nativeId": 258,
-          "reason": "long-range-needs-occurrence-review"
-        },
-        {
-          "nativeId": 279,
           "reason": "long-range-needs-occurrence-review"
         }
       ],
       "receipts": [
         {
-          "url": "https://agenda.henares.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://agenda.henares.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://agenda.henares.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://agenda.henares.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:14.321594Z",
-          "bytes": 14271,
-          "sha256": "2cbd4c11d81bdb68356bc1803f8c700a9911c8918c83ab8f36652e8bb57de425"
+          "checkedAt": "2026-12-29T20:52:29.404359Z",
+          "bytes": 11926,
+          "sha256": "ae1f1ec9fa39e5dd904b2f3901b44568809c15f1bc1668478729ac0f44345ff8"
         }
       ],
-      "rawCount": 23
+      "rawCount": 20
     },
     {
       "sourceId": "gancio:agenda.reteappenninica.it",
       "url": "https://agenda.reteappenninica.it",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:11.954958Z",
+      "checkedAt": "2026-12-29T20:52:26.197050Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://agenda.reteappenninica.it/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://agenda.reteappenninica.it/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://agenda.reteappenninica.it/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://agenda.reteappenninica.it/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:11.954958Z",
+          "checkedAt": "2026-12-29T20:52:26.197050Z",
           "bytes": 8460,
           "sha256": "6369c10692f41cf4490db904d872e679fc2c48c5970944e8209dda7cb6d6d3b4"
         }
@@ -82,15 +74,15 @@
       "sourceId": "gancio:agenda.rouen-luttes.org",
       "url": "https://agenda.rouen-luttes.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:14.496248Z",
+      "checkedAt": "2026-12-29T20:52:29.776762Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://agenda.rouen-luttes.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://agenda.rouen-luttes.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://agenda.rouen-luttes.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://agenda.rouen-luttes.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:14.496248Z",
+          "checkedAt": "2026-12-29T20:52:29.776762Z",
           "bytes": 3995,
           "sha256": "d415e78c6418eadc13b50bb708b2c29bb99e95e18436326471849b147c784df6"
         }
@@ -101,15 +93,15 @@
       "sourceId": "gancio:agenda.subterrania.es",
       "url": "https://agenda.subterrania.es",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:18.083212Z",
+      "checkedAt": "2026-12-29T20:52:35.118468Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://agenda.subterrania.es/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://agenda.subterrania.es/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://agenda.subterrania.es/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://agenda.subterrania.es/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:18.083212Z",
+          "checkedAt": "2026-12-29T20:52:35.118468Z",
           "bytes": 1106,
           "sha256": "072ff168d914b8a21a792ea952b5cf59f27295f414e76d67656bd2de132b2ec2"
         }
@@ -120,15 +112,15 @@
       "sourceId": "gancio:agendamilitantloiret.emancipe.org",
       "url": "https://agendamilitantloiret.emancipe.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:17.737149Z",
+      "checkedAt": "2026-12-29T20:52:34.213322Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://agendamilitantloiret.emancipe.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://agendamilitantloiret.emancipe.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://agendamilitantloiret.emancipe.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://agendamilitantloiret.emancipe.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:17.737149Z",
+          "checkedAt": "2026-12-29T20:52:34.213322Z",
           "bytes": 9984,
           "sha256": "ed5d4d807aaba16dd7b181c15ed9db930250f22d6ef1a83ac3cf50b02185fbbf"
         }
@@ -139,15 +131,15 @@
       "sourceId": "gancio:akce.nolog.cz",
       "url": "https://akce.nolog.cz",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:17.695442Z",
+      "checkedAt": "2026-12-29T20:52:34.498014Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://akce.nolog.cz/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://akce.nolog.cz/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://akce.nolog.cz/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://akce.nolog.cz/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:17.695442Z",
+          "checkedAt": "2026-12-29T20:52:34.498014Z",
           "bytes": 11621,
           "sha256": "6119c939d05339a66537da43afe201dde7313315fd7479f622c4194652cc5623"
         }
@@ -158,15 +150,15 @@
       "sourceId": "gancio:autonoma.red",
       "url": "https://autonoma.red",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:18.083335Z",
+      "checkedAt": "2026-12-29T20:52:35.082530Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://autonoma.red/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://autonoma.red/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://autonoma.red/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://autonoma.red/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:18.083335Z",
+          "checkedAt": "2026-12-29T20:52:35.082530Z",
           "bytes": 2,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
         }
@@ -177,26 +169,26 @@
       "sourceId": "gancio:balotta.org",
       "url": "https://balotta.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:11.446382Z",
+      "checkedAt": "2026-12-29T20:52:25.430037Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://balotta.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://balotta.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://balotta.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://balotta.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:11.446382Z",
-          "bytes": 16881,
-          "sha256": "989679a06f6b8c948779a8af0a7cf02625033178dc2b7cc0321e368c98950307"
+          "checkedAt": "2026-12-29T20:52:25.430037Z",
+          "bytes": 17368,
+          "sha256": "f5ba2fcd7e876607f23e86c1b858914c2082efba1147ca8c8720f4d6c9012a92"
         }
       ],
-      "rawCount": 30
+      "rawCount": 31
     },
     {
       "sourceId": "gancio:bcn.convoca.la",
       "url": "https://bcn.convoca.la",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:13.716428Z",
+      "checkedAt": "2026-12-29T20:52:28.473829Z",
       "state": "partial",
       "rejected": [
         {
@@ -204,41 +196,41 @@
           "reason": "long-range-needs-occurrence-review"
         },
         {
-          "nativeId": 16362,
+          "nativeId": 16419,
           "reason": "end-before-start"
         },
         {
-          "nativeId": 16419,
+          "nativeId": 16458,
           "reason": "end-before-start"
         }
       ],
       "receipts": [
         {
-          "url": "https://bcn.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://bcn.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://bcn.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://bcn.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:13.716428Z",
-          "bytes": 60866,
-          "sha256": "49463b183dcc88607a44e6db847f391f88d95ca615de951b02eb6f9cfffae624"
+          "checkedAt": "2026-12-29T20:52:28.473829Z",
+          "bytes": 59418,
+          "sha256": "9726f8ddce342da0047b5538419c3d05f10be75083e3c54143911ad5e104f8a3"
         }
       ],
-      "rawCount": 101
+      "rawCount": 98
     },
     {
       "sourceId": "gancio:berlin.askapunk.de",
       "url": "https://berlin.askapunk.de",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:15.846940Z",
+      "checkedAt": "2026-12-29T20:52:32.035800Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://berlin.askapunk.de/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://berlin.askapunk.de/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://berlin.askapunk.de/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://berlin.askapunk.de/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:15.846940Z",
-          "bytes": 25464,
-          "sha256": "7919a2a00c575b32fa119f87d22c1573ca1847e4a3f1c8451333686735413b49"
+          "checkedAt": "2026-12-29T20:52:32.035800Z",
+          "bytes": 25338,
+          "sha256": "86edc8fa8ad39dd35b02e3fee91d89238264c05fe4fde4f156897a1f9ac2792d"
         }
       ],
       "rawCount": 45
@@ -247,53 +239,53 @@
       "sourceId": "gancio:bonn.jetzt",
       "url": "https://bonn.jetzt",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:18.995758Z",
+      "checkedAt": "2026-12-29T20:52:36.936961Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://bonn.jetzt/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://bonn.jetzt/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://bonn.jetzt/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://bonn.jetzt/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:18.995758Z",
-          "bytes": 35322,
-          "sha256": "03d4f1aaecfb41e989373fb4c688d300b97f65020069ecaaed1855e294a2521c"
+          "checkedAt": "2026-12-29T20:52:36.936961Z",
+          "bytes": 35935,
+          "sha256": "2611547290008c77737f71dd99ede8d865607f028e72ab34421495db1f2bbf3f"
         }
       ],
-      "rawCount": 57
+      "rawCount": 58
     },
     {
       "sourceId": "gancio:botep.org",
       "url": "https://botep.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:12.660932Z",
+      "checkedAt": "2026-12-29T20:52:26.931710Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://botep.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://botep.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://botep.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://botep.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:12.660932Z",
-          "bytes": 6302,
-          "sha256": "e17809dc745c04a729782223eee1fe6c44de1aa6f20eb5de80d1a0eac5ca465b"
+          "checkedAt": "2026-12-29T20:52:26.931710Z",
+          "bytes": 5436,
+          "sha256": "4725cea873db6235cf08743662f12beaea00b7396fff023fa45bee018f689114"
         }
       ],
-      "rawCount": 13
+      "rawCount": 11
     },
     {
       "sourceId": "gancio:burgos.convoca.la",
       "url": "https://burgos.convoca.la",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:13.175143Z",
+      "checkedAt": "2026-12-29T20:52:28.109381Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://burgos.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://burgos.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://burgos.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://burgos.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:13.175143Z",
+          "checkedAt": "2026-12-29T20:52:28.109381Z",
           "bytes": 1565,
           "sha256": "fe31a7feff87fd245a55ccdb90eadc5313d9bac949a3316298440f9449cd3ef3"
         }
@@ -304,17 +296,17 @@
       "sourceId": "gancio:calendari.cc",
       "url": "https://calendari.cc",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:15.229480Z",
+      "checkedAt": "2026-12-29T20:52:30.764469Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://calendari.cc/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://calendari.cc/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://calendari.cc/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://calendari.cc/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:15.229480Z",
+          "checkedAt": "2026-12-29T20:52:30.764469Z",
           "bytes": 23780,
-          "sha256": "c9f1089d92451fcb7094f0ae4a151188b25bd74cc67b1b7ed01db48df7876407"
+          "sha256": "51bed200743139ed85a2e0fdcddb9d40bd609eeb6f818d225e65ed86efb49a3e"
         }
       ],
       "rawCount": 43
@@ -323,15 +315,15 @@
       "sourceId": "gancio:calendario.extinctionrebellion.es",
       "url": "https://calendario.extinctionrebellion.es",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:15.758223Z",
+      "checkedAt": "2026-12-29T20:52:31.385058Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://calendario.extinctionrebellion.es/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://calendario.extinctionrebellion.es/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://calendario.extinctionrebellion.es/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://calendario.extinctionrebellion.es/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:15.758223Z",
+          "checkedAt": "2026-12-29T20:52:31.385058Z",
           "bytes": 1015,
           "sha256": "6cc0446ac8cdf4733890912dd7c43ff6d9a67b626ccf1250c896d5eca5a4ab61"
         }
@@ -342,15 +334,15 @@
       "sourceId": "gancio:calndr.de",
       "url": "https://calndr.de",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:18.763277Z",
+      "checkedAt": "2026-12-29T20:52:35.901623Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://calndr.de/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://calndr.de/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://calndr.de/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://calndr.de/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:18.763277Z",
+          "checkedAt": "2026-12-29T20:52:35.901623Z",
           "bytes": 6084,
           "sha256": "4f38cdf987426487f69516d2dd92d474fa4b5706afb221406c59486c4c09c492"
         }
@@ -361,34 +353,34 @@
       "sourceId": "gancio:camifa.net",
       "url": "https://camifa.net",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:11.929919Z",
+      "checkedAt": "2026-12-29T20:52:26.320787Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://camifa.net/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://camifa.net/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://camifa.net/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://camifa.net/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:11.929919Z",
-          "bytes": 21935,
-          "sha256": "2a892a6a16bce4c10f0ce2dae92b3bcbef3b78d7a201655706a9c527365cc664"
+          "checkedAt": "2026-12-29T20:52:26.320787Z",
+          "bytes": 20649,
+          "sha256": "9421fb31124095cb02d3a9be13897c7f8bcb29fca6d6e971948e1416bbd17891"
         }
       ],
-      "rawCount": 35
+      "rawCount": 33
     },
     {
       "sourceId": "gancio:castello.convoca.la",
       "url": "https://castello.convoca.la",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:16.709446Z",
+      "checkedAt": "2026-12-29T20:52:33.280714Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://castello.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://castello.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://castello.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://castello.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:16.709446Z",
+          "checkedAt": "2026-12-29T20:52:33.280714Z",
           "bytes": 1807,
           "sha256": "8e659e83c5ecaeea4167d985ffd9a96aaaee55b32a4044bf41c74b7ba789eeb5"
         }
@@ -399,7 +391,7 @@
       "sourceId": "gancio:devent.cz",
       "url": "https://devent.cz",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:17.164056Z",
+      "checkedAt": "2026-12-29T20:52:33.824658Z",
       "state": "partial",
       "rejected": [
         {
@@ -413,29 +405,29 @@
       ],
       "receipts": [
         {
-          "url": "https://devent.cz/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://devent.cz/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://devent.cz/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://devent.cz/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:17.164056Z",
-          "bytes": 16530,
-          "sha256": "093434d8f745dc91b73e8d656ee1eb49790a1fce682b74c6426467bb77a3dc5b"
+          "checkedAt": "2026-12-29T20:52:33.824658Z",
+          "bytes": 15906,
+          "sha256": "ff5afdf2aca51014633a6be888f4a854092a6b08199ffc4a6b03191e66438163"
         }
       ],
-      "rawCount": 27
+      "rawCount": 26
     },
     {
       "sourceId": "gancio:eif.convoca.la",
       "url": "https://eif.convoca.la",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:13.672727Z",
+      "checkedAt": "2026-12-29T20:52:28.623219Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://eif.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://eif.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://eif.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://eif.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:13.672727Z",
+          "checkedAt": "2026-12-29T20:52:28.623219Z",
           "bytes": 4261,
           "sha256": "ab65fc079f6c388fd9557fb54942e178005b62a237a844d6fc39011ff108d2f7"
         }
@@ -446,7 +438,7 @@
       "sourceId": "gancio:enredad.es",
       "url": "https://enredad.es",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:14.672332Z",
+      "checkedAt": "2026-12-29T20:52:29.908035Z",
       "state": "partial",
       "rejected": [
         {
@@ -500,29 +492,29 @@
       ],
       "receipts": [
         {
-          "url": "https://enredad.es/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://enredad.es/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://enredad.es/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://enredad.es/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:14.672332Z",
-          "bytes": 111128,
-          "sha256": "3c1690c6544cb23ae7f739bddc772109df7e55178143a4df2e2ea6251530404f"
+          "checkedAt": "2026-12-29T20:52:29.908035Z",
+          "bytes": 107979,
+          "sha256": "1474bd4ebc9844a0c959e2bb2bf5bbd2129d001375d0ef5ee0578955a4c5613a"
         }
       ],
-      "rawCount": 99
+      "rawCount": 97
     },
     {
       "sourceId": "gancio:eventos.coletivos.org",
       "url": "https://eventos.coletivos.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:15.817874Z",
+      "checkedAt": "2026-12-29T20:52:31.546657Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://eventos.coletivos.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://eventos.coletivos.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://eventos.coletivos.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://eventos.coletivos.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:15.817874Z",
+          "checkedAt": "2026-12-29T20:52:31.546657Z",
           "bytes": 17681,
           "sha256": "e7ed96c3bcc20e0124b830446a95f516c1f183c7d2fd1e6b1681432f248b852b"
         }
@@ -533,15 +525,15 @@
       "sourceId": "gancio:eventos.lhc.net.br",
       "url": "https://eventos.lhc.net.br",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:15.777281Z",
+      "checkedAt": "2026-12-29T20:52:31.474204Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://eventos.lhc.net.br/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://eventos.lhc.net.br/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://eventos.lhc.net.br/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://eventos.lhc.net.br/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:15.777281Z",
+          "checkedAt": "2026-12-29T20:52:31.474204Z",
           "bytes": 5783,
           "sha256": "8cedb54b89f15dea2572e1b8ec40bbb1012d8ee4e97e7b2ccfec753d0a372396"
         }
@@ -552,17 +544,17 @@
       "sourceId": "gancio:eventosmurcia.org",
       "url": "https://eventosmurcia.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:14.044257Z",
+      "checkedAt": "2026-12-29T20:52:29.107441Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://eventosmurcia.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://eventosmurcia.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://eventosmurcia.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://eventosmurcia.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:14.044257Z",
+          "checkedAt": "2026-12-29T20:52:29.107441Z",
           "bytes": 9061,
-          "sha256": "1f29e3fd37e2d9c1715e68349c43716d98aff7ec5e14f1bcbad73c332dfc5eb0"
+          "sha256": "b7be3adfd6c0d74ad00802e8ef337928d3c130727c14ec77b6c88bd281574336"
         }
       ],
       "rawCount": 12
@@ -571,15 +563,15 @@
       "sourceId": "gancio:events.rheinmain.social",
       "url": "https://events.rheinmain.social",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:14.954722Z",
+      "checkedAt": "2026-12-29T20:52:30.076958Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://events.rheinmain.social/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://events.rheinmain.social/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://events.rheinmain.social/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://events.rheinmain.social/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:14.954722Z",
+          "checkedAt": "2026-12-29T20:52:30.076958Z",
           "bytes": 16291,
           "sha256": "e7f06bea8b4a782b96f8a83f7152fedf8a2662736e00af19d462cb3714f88420"
         }
@@ -590,15 +582,15 @@
       "sourceId": "gancio:flyinghigh-bonn.org",
       "url": "https://flyinghigh-bonn.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:15.289303Z",
+      "checkedAt": "2026-12-29T20:52:30.462151Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://flyinghigh-bonn.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://flyinghigh-bonn.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://flyinghigh-bonn.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://flyinghigh-bonn.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:15.289303Z",
+          "checkedAt": "2026-12-29T20:52:30.462151Z",
           "bytes": 10666,
           "sha256": "2a3bef3794fafb5541300e04b30815b95387117bcf13713ebef0c2728d20340e"
         }
@@ -609,36 +601,36 @@
       "sourceId": "gancio:gancio.cisti.org",
       "url": "https://gancio.cisti.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:11.184112Z",
+      "checkedAt": "2026-12-29T20:52:25.446911Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://gancio.cisti.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://gancio.cisti.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://gancio.cisti.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://gancio.cisti.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:11.184112Z",
-          "bytes": 10073,
-          "sha256": "228cafb3cc973993489f3e69eed3d5a1b8293cc463370b4acc7bcb91ff48403a"
+          "checkedAt": "2026-12-29T20:52:25.446911Z",
+          "bytes": 9627,
+          "sha256": "93dc69b1ac3cf58203239cf37c14eba18526568e9a631c2122ca81c3122c4c98"
         }
       ],
-      "rawCount": 20
+      "rawCount": 19
     },
     {
       "sourceId": "gancio:gancio.daghe.xyz",
       "url": "https://gancio.daghe.xyz",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:12.325686Z",
+      "checkedAt": "2026-12-29T20:52:26.662400Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://gancio.daghe.xyz/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://gancio.daghe.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://gancio.daghe.xyz/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://gancio.daghe.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:12.325686Z",
-          "bytes": 17657,
-          "sha256": "d826fcfd9228e9ae6d8b53047d664d3c03d8c518df0a299de4c2b64287e88f23"
+          "checkedAt": "2026-12-29T20:52:26.662400Z",
+          "bytes": 17320,
+          "sha256": "3e6ebd0a23ecc3e362b8bb8902de27e8c5d54a3a9e830cf891fac9d3cd14e6bb"
         }
       ],
       "rawCount": 39
@@ -647,7 +639,7 @@
       "sourceId": "gancio:gancio.graz.events",
       "url": "https://gancio.graz.events",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:15.274414Z",
+      "checkedAt": "2026-12-29T20:52:31.135621Z",
       "state": "partial",
       "rejected": [
         {
@@ -657,10 +649,10 @@
       ],
       "receipts": [
         {
-          "url": "https://gancio.graz.events/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://gancio.graz.events/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://gancio.graz.events/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://gancio.graz.events/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:15.274414Z",
+          "checkedAt": "2026-12-29T20:52:31.135621Z",
           "bytes": 5545,
           "sha256": "7c3b036b7e4fc9dc375c71fdfbff017a82a8d09b4a47a853e55634afc63d9b66"
         }
@@ -671,15 +663,15 @@
       "sourceId": "gancio:gancio.invegendo.org",
       "url": "https://gancio.invegendo.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:12.388856Z",
+      "checkedAt": "2026-12-29T20:52:26.728342Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://gancio.invegendo.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://gancio.invegendo.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://gancio.invegendo.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://gancio.invegendo.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:12.388856Z",
+          "checkedAt": "2026-12-29T20:52:26.728342Z",
           "bytes": 7987,
           "sha256": "bc6cc383b3e7bca075092def728f5158ae9abaa9f03d5026a0d483cf5533b739"
         }
@@ -690,26 +682,26 @@
       "sourceId": "gancio:hacker.convoca.la",
       "url": "https://hacker.convoca.la",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:17.120793Z",
+      "checkedAt": "2026-12-29T20:52:33.269716Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://hacker.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://hacker.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://hacker.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://hacker.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:17.120793Z",
-          "bytes": 2163,
-          "sha256": "82968e6e6388e2c20e4f602d1cecc5005d5d381c43bae96bcb5a10383df53a40"
+          "checkedAt": "2026-12-29T20:52:33.269716Z",
+          "bytes": 1829,
+          "sha256": "549efe4b9aca804302bfff7cadba3c26a81bbda9e605a941e812fee97a21c077"
         }
       ],
-      "rawCount": 6
+      "rawCount": 5
     },
     {
       "sourceId": "gancio:infoates.cat",
       "url": "https://infoates.cat",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:14.793940Z",
+      "checkedAt": "2026-12-29T20:52:30.078010Z",
       "state": "failed",
       "rejected": [],
       "receipts": [],
@@ -719,55 +711,55 @@
       "sourceId": "gancio:jamme.la",
       "url": "https://jamme.la",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:11.784644Z",
+      "checkedAt": "2026-12-29T20:52:26.280875Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://jamme.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://jamme.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://jamme.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://jamme.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:11.784644Z",
-          "bytes": 7563,
-          "sha256": "c717b1e85ecfe45b1435fe9ba592f0d0ba223dec4f989714db061c18fb089334"
+          "checkedAt": "2026-12-29T20:52:26.280875Z",
+          "bytes": 6998,
+          "sha256": "02074f9d01bc0e7a8049fa507e70b1ae5a5b177e0d4bea9f72c6efbf635352ec"
         }
       ],
-      "rawCount": 15
+      "rawCount": 14
     },
     {
       "sourceId": "gancio:keepkarlsruheboring.org",
       "url": "https://keepkarlsruheboring.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:16.479630Z",
+      "checkedAt": "2026-12-29T20:52:32.995866Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://keepkarlsruheboring.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://keepkarlsruheboring.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://keepkarlsruheboring.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://keepkarlsruheboring.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:16.479630Z",
-          "bytes": 82165,
-          "sha256": "a8604906411e83e00a7a1317e038f2cad54018a40dacca92340c87f666c70617"
+          "checkedAt": "2026-12-29T20:52:32.995866Z",
+          "bytes": 82902,
+          "sha256": "46847cce6cbb4637af8b186a29f19c66e1ad500b237d1d4493ff48845c4f1025"
         }
       ],
-      "rawCount": 136
+      "rawCount": 137
     },
     {
       "sourceId": "gancio:koledar.kompot.si",
       "url": "https://koledar.kompot.si",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:16.538603Z",
+      "checkedAt": "2026-12-29T20:52:32.301196Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://koledar.kompot.si/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://koledar.kompot.si/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://koledar.kompot.si/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://koledar.kompot.si/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:16.538603Z",
+          "checkedAt": "2026-12-29T20:52:32.301196Z",
           "bytes": 12693,
-          "sha256": "5a8798af70184dad36904d6d6964bda58c682cd4f53257469c7e14d96d586a3a"
+          "sha256": "2ebbf56208106c4d4b55b7bb772842fdb59b7104a8251e44e643b5cfd31ee206"
         }
       ],
       "rawCount": 21
@@ -776,15 +768,15 @@
       "sourceId": "gancio:lakelogaztetxea.net",
       "url": "https://lakelogaztetxea.net",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:18.227761Z",
+      "checkedAt": "2026-12-29T20:52:39.863618Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://lakelogaztetxea.net/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://lakelogaztetxea.net/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://lakelogaztetxea.net/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://lakelogaztetxea.net/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:18.227761Z",
+          "checkedAt": "2026-12-29T20:52:39.863618Z",
           "bytes": 2546,
           "sha256": "845d8972e756f42650bc3d8c4e0832189da5b21b0e92a25f3ecec90dd6a233d7"
         }
@@ -795,34 +787,34 @@
       "sourceId": "gancio:lamanifestive.fr",
       "url": "https://lamanifestive.fr",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:14.434655Z",
+      "checkedAt": "2026-12-29T20:52:29.678627Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://lamanifestive.fr/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://lamanifestive.fr/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://lamanifestive.fr/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://lamanifestive.fr/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:14.434655Z",
-          "bytes": 5012,
-          "sha256": "312e7e6102a0ea5e0e8ec157c2be2a4d2163a0ea2e9f4a83d9e284f4ae76d2ec"
+          "checkedAt": "2026-12-29T20:52:29.678627Z",
+          "bytes": 6111,
+          "sha256": "4e84fca214b7456972e1992422e7c3dddc9bc1eb91bdc4dbd0c76e9daecea022"
         }
       ],
-      "rawCount": 9
+      "rawCount": 11
     },
     {
       "sourceId": "gancio:lapunta.org",
       "url": "https://lapunta.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:11.258141Z",
+      "checkedAt": "2026-12-29T20:52:25.174113Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://lapunta.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://lapunta.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://lapunta.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://lapunta.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:11.258141Z",
+          "checkedAt": "2026-12-29T20:52:25.174113Z",
           "bytes": 11846,
           "sha256": "d46656beca4adb2f86a0df373b09db33467c1a64cd479d61d50287a758980274"
         }
@@ -833,17 +825,17 @@
       "sourceId": "gancio:lasitua.org",
       "url": "https://lasitua.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:11.350487Z",
+      "checkedAt": "2026-12-29T20:52:25.313032Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://lasitua.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://lasitua.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://lasitua.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://lasitua.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:11.350487Z",
+          "checkedAt": "2026-12-29T20:52:25.313032Z",
           "bytes": 11961,
-          "sha256": "e49b35b61cfc50e9eb3175427ec465b774f02d48bfca0990aa55f61df95f819b"
+          "sha256": "f741eab646aada3f47f74dfdeccc91b89398f2c957a6893d859fd8beba186059"
         }
       ],
       "rawCount": 23
@@ -852,7 +844,7 @@
       "sourceId": "gancio:lucitr.one",
       "url": "https://lucitr.one",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:12.562123Z",
+      "checkedAt": "2026-12-29T20:52:26.932203Z",
       "state": "failed",
       "rejected": [],
       "receipts": [],
@@ -862,7 +854,7 @@
       "sourceId": "gancio:mad.convoca.la",
       "url": "https://mad.convoca.la",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:13.911664Z",
+      "checkedAt": "2026-12-29T20:52:28.883072Z",
       "state": "partial",
       "rejected": [
         {
@@ -872,48 +864,48 @@
       ],
       "receipts": [
         {
-          "url": "https://mad.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://mad.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://mad.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://mad.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:13.911664Z",
-          "bytes": 39302,
-          "sha256": "d367163b727eb1dc61b87c0c95ee9b5f51cd07f62b736614096f1e5f13388ece"
+          "checkedAt": "2026-12-29T20:52:28.883072Z",
+          "bytes": 35484,
+          "sha256": "cc18286e55782c76833d301b64de86f5f25957f46ddecdfcc173b8ae2b0bceb4"
         }
       ],
-      "rawCount": 69
+      "rawCount": 62
     },
     {
       "sourceId": "gancio:mallorca.convoca.la",
       "url": "https://mallorca.convoca.la",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:13.677518Z",
+      "checkedAt": "2026-12-29T20:52:28.601970Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://mallorca.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://mallorca.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://mallorca.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://mallorca.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:13.677518Z",
-          "bytes": 1412,
-          "sha256": "bf98ec475f98662cdb48e7ccd7b1970d786f30a2744d4113c0ea3994caea08bc"
+          "checkedAt": "2026-12-29T20:52:28.601970Z",
+          "bytes": 966,
+          "sha256": "0e641dde82ba3be92586ee69d718223d0e6008efa61eca2a8c670b29dd9260fa"
         }
       ],
-      "rawCount": 3
+      "rawCount": 2
     },
     {
       "sourceId": "gancio:meh.convoca.la",
       "url": "https://meh.convoca.la",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:13.158369Z",
+      "checkedAt": "2026-12-29T20:52:28.046454Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://meh.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://meh.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://meh.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://meh.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:13.158369Z",
+          "checkedAt": "2026-12-29T20:52:28.046454Z",
           "bytes": 4313,
           "sha256": "49e5b966e5f9d7284b53edbaddc34eff2b51746447ce5a3ca8937b26befaa040"
         }
@@ -924,36 +916,36 @@
       "sourceId": "gancio:mlg.convoca.la",
       "url": "https://mlg.convoca.la",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:17.123358Z",
+      "checkedAt": "2026-12-29T20:52:33.789900Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://mlg.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://mlg.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://mlg.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://mlg.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:17.123358Z",
-          "bytes": 5101,
-          "sha256": "7c631fa28cd7efe9e84a8a95b0f6ca9af0160504388db512fcf7380790e8118c"
+          "checkedAt": "2026-12-29T20:52:33.789900Z",
+          "bytes": 2793,
+          "sha256": "055d2f19abbd6af80892e3f917b034b0c439f7f165fd8c115d5364b2732c87a8"
         }
       ],
-      "rawCount": 11
+      "rawCount": 6
     },
     {
       "sourceId": "gancio:montreal.askapunk.net",
       "url": "https://montreal.askapunk.net",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:15.074789Z",
+      "checkedAt": "2026-12-29T20:52:30.396744Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://montreal.askapunk.net/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://montreal.askapunk.net/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://montreal.askapunk.net/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://montreal.askapunk.net/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:15.074789Z",
-          "bytes": 11844,
-          "sha256": "76d520eeb98fa184e7e4f8647924995f0409e7935babb2660373997445168ad4"
+          "checkedAt": "2026-12-29T20:52:30.396744Z",
+          "bytes": 11906,
+          "sha256": "24baafb804bc86a5d04c71e1e0c8f84d4491aa72db74ef6a4535d295abe17437"
         }
       ],
       "rawCount": 21
@@ -962,7 +954,7 @@
       "sourceId": "gancio:offbeat.amsterdam",
       "url": "https://offbeat.amsterdam",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:19.484183Z",
+      "checkedAt": "2026-12-29T20:52:36.983457Z",
       "state": "partial",
       "rejected": [
         {
@@ -1012,45 +1004,45 @@
       ],
       "receipts": [
         {
-          "url": "https://offbeat.amsterdam/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://offbeat.amsterdam/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://offbeat.amsterdam/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://offbeat.amsterdam/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:16.758328Z",
-          "bytes": 301176,
-          "sha256": "73192f7f0b5b0e1a636a9f10f8e0f6a4562fd498191917609e4122c35957e57e"
+          "checkedAt": "2026-12-29T20:52:32.891236Z",
+          "bytes": 301602,
+          "sha256": "843326174b0ea2ab1c3634d81fe2f2490b13602ba938ae0520b559b59dade38a"
         },
         {
-          "url": "https://offbeat.amsterdam/api/events?start=1797946990&end=1808919790&max=500&page=1&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://offbeat.amsterdam/api/events?start=1797946990&end=1808919790&max=500&page=1&show_recurrent=true&show_multidate=true",
+          "url": "https://offbeat.amsterdam/api/events?start=1797972744&end=1808945544&max=500&page=1&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://offbeat.amsterdam/api/events?start=1797972744&end=1808945544&max=500&page=1&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:17.833881Z",
-          "bytes": 307449,
-          "sha256": "dccb402a40fb055407b4fada0160518ac3ffc422ad1d092e0e540a25487b79ae"
+          "checkedAt": "2026-12-29T20:52:34.235448Z",
+          "bytes": 306780,
+          "sha256": "88e5f36afa1d4642c2b5273587b5114ccaadaae4039629472718b4d45a2432f3"
         },
         {
-          "url": "https://offbeat.amsterdam/api/events?start=1797946990&end=1808919790&max=500&page=2&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://offbeat.amsterdam/api/events?start=1797946990&end=1808919790&max=500&page=2&show_recurrent=true&show_multidate=true",
+          "url": "https://offbeat.amsterdam/api/events?start=1797972744&end=1808945544&max=500&page=2&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://offbeat.amsterdam/api/events?start=1797972744&end=1808945544&max=500&page=2&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:18.881773Z",
-          "bytes": 296505,
-          "sha256": "efdae7c39d01257ba8dcc4dad1d9c2e4104519750b5c40765aadb43623dceba3"
+          "checkedAt": "2026-12-29T20:52:35.625673Z",
+          "bytes": 296445,
+          "sha256": "ce476a4d00d39846853ed8b64061dff83deb090293f521396bcaf0437c547a78"
         },
         {
-          "url": "https://offbeat.amsterdam/api/events?start=1797946990&end=1808919790&max=500&page=3&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://offbeat.amsterdam/api/events?start=1797946990&end=1808919790&max=500&page=3&show_recurrent=true&show_multidate=true",
+          "url": "https://offbeat.amsterdam/api/events?start=1797972744&end=1808945544&max=500&page=3&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://offbeat.amsterdam/api/events?start=1797972744&end=1808945544&max=500&page=3&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:19.484183Z",
-          "bytes": 108833,
-          "sha256": "165cff6caa8372b36a822955ca4c6ad0a5c8c19009be39a4b9198c11baf2e410"
+          "checkedAt": "2026-12-29T20:52:36.983457Z",
+          "bytes": 107123,
+          "sha256": "8e0e15d396d9b75ba3a50da4a971e88be6403c9f661251c6f49d2c2504ffd27d"
         }
       ],
-      "rawCount": 1686
+      "rawCount": 1683
     },
     {
       "sourceId": "gancio:puntello.org",
       "url": "https://puntello.org",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:11.476440Z",
+      "checkedAt": "2026-12-29T20:52:25.380460Z",
       "state": "partial",
       "rejected": [
         {
@@ -1060,10 +1052,10 @@
       ],
       "receipts": [
         {
-          "url": "https://puntello.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://puntello.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://puntello.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://puntello.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:11.476440Z",
+          "checkedAt": "2026-12-29T20:52:25.380460Z",
           "bytes": 14362,
           "sha256": "1a7fa5f702712ca17006b09b14faf58a3a1f323be84c6237dadc455360117867"
         }
@@ -1074,34 +1066,34 @@
       "sourceId": "gancio:rebaltela.org",
       "url": "https://rebaltela.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:12.168546Z",
+      "checkedAt": "2026-12-29T20:52:26.215084Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://rebaltela.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://rebaltela.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://rebaltela.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://rebaltela.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:12.168546Z",
-          "bytes": 9549,
-          "sha256": "d684cde53102e1bbdfd39c9b50fcf61357ba430236dbbc659466878cddc83a03"
+          "checkedAt": "2026-12-29T20:52:26.215084Z",
+          "bytes": 11334,
+          "sha256": "f1534174cd565703552e351083ff33909bf7933c03dbdf6c2186c360d83e031a"
         }
       ],
-      "rawCount": 16
+      "rawCount": 19
     },
     {
       "sourceId": "gancio:rezonek.fr",
       "url": "https://rezonek.fr",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:17.521875Z",
+      "checkedAt": "2026-12-29T20:52:34.595062Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://rezonek.fr/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://rezonek.fr/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://rezonek.fr/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://rezonek.fr/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:17.521875Z",
+          "checkedAt": "2026-12-29T20:52:34.595062Z",
           "bytes": 1221,
           "sha256": "1c88703420c7c2bf847368a64e532d0bd23e3f02190cac336c1c31c83520d34c"
         }
@@ -1112,7 +1104,7 @@
       "sourceId": "gancio:roma.convoca.la",
       "url": "https://roma.convoca.la",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:12.811838Z",
+      "checkedAt": "2026-12-29T20:52:27.558569Z",
       "state": "partial",
       "rejected": [
         {
@@ -1122,12 +1114,12 @@
       ],
       "receipts": [
         {
-          "url": "https://roma.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://roma.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://roma.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://roma.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:12.811838Z",
-          "bytes": 18116,
-          "sha256": "f21563a853902610a6ab0d22e1c9c41cd39e9837b42515fec3312b5cc149d176"
+          "checkedAt": "2026-12-29T20:52:27.558569Z",
+          "bytes": 17987,
+          "sha256": "2881d566890885cf1334bb665bb51b6c3b5e5808742e0d0a796fe108ed70c335"
         }
       ],
       "rawCount": 34
@@ -1136,15 +1128,15 @@
       "sourceId": "gancio:sabina.convoca.la",
       "url": "https://sabina.convoca.la",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:13.172244Z",
+      "checkedAt": "2026-12-29T20:52:27.387979Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://sabina.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://sabina.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://sabina.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://sabina.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:13.172244Z",
+          "checkedAt": "2026-12-29T20:52:27.387979Z",
           "bytes": 2,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
         }
@@ -1155,7 +1147,7 @@
       "sourceId": "gancio:sapratza.in",
       "url": "https://sapratza.in",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:10.643218Z",
+      "checkedAt": "2026-12-29T20:52:24.330647Z",
       "state": "failed",
       "rejected": [],
       "receipts": [],
@@ -1165,15 +1157,15 @@
       "sourceId": "gancio:sciamsciam.org",
       "url": "https://sciamsciam.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:12.549080Z",
+      "checkedAt": "2026-12-29T20:52:27.008886Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://sciamsciam.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://sciamsciam.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://sciamsciam.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://sciamsciam.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:12.549080Z",
+          "checkedAt": "2026-12-29T20:52:27.008886Z",
           "bytes": 2,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
         }
@@ -1184,34 +1176,34 @@
       "sourceId": "gancio:scruscio.org",
       "url": "https://scruscio.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:12.552048Z",
+      "checkedAt": "2026-12-29T20:52:27.129622Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://scruscio.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://scruscio.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://scruscio.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://scruscio.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:12.552048Z",
-          "bytes": 2906,
-          "sha256": "2420efb918bcc5da1cf0b88b79d9385306a84765d44f8ead42a835d0a9ee626d"
+          "checkedAt": "2026-12-29T20:52:27.129622Z",
+          "bytes": 2445,
+          "sha256": "057caaf5cdc3bbf0930e7ab5ff5e08aeadc4c54dc4f2425114f15062e4d2343b"
         }
       ],
-      "rawCount": 6
+      "rawCount": 5
     },
     {
       "sourceId": "gancio:tramuntana.convoca.la",
       "url": "https://tramuntana.convoca.la",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:14.019312Z",
+      "checkedAt": "2026-12-29T20:52:29.087269Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://tramuntana.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://tramuntana.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://tramuntana.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://tramuntana.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:14.019312Z",
+          "checkedAt": "2026-12-29T20:52:29.087269Z",
           "bytes": 2,
           "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
         }
@@ -1222,7 +1214,7 @@
       "sourceId": "gancio:vagancio.partidopirata.com.ar",
       "url": "https://vagancio.partidopirata.com.ar",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:16.116343Z",
+      "checkedAt": "2026-12-29T20:52:32.106484Z",
       "state": "partial",
       "rejected": [
         {
@@ -1232,40 +1224,40 @@
       ],
       "receipts": [
         {
-          "url": "https://vagancio.partidopirata.com.ar/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://vagancio.partidopirata.com.ar/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://vagancio.partidopirata.com.ar/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://vagancio.partidopirata.com.ar/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:16.116343Z",
-          "bytes": 24808,
-          "sha256": "91ebe56bb844df6df60be661afe1530a41576f7121db1f898213d8334f3fd67e"
+          "checkedAt": "2026-12-29T20:52:32.106484Z",
+          "bytes": 25862,
+          "sha256": "f31fbe92ec5d8a13147b9cac4eaab47e59b1c19ddba9d6e26ca3cfefd2a9bc5a"
         }
       ],
-      "rawCount": 43
+      "rawCount": 45
     },
     {
       "sourceId": "gancio:www.aleale.org",
       "url": "https://www.aleale.org",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:14.792010Z",
+      "checkedAt": "2026-12-29T20:52:30.086570Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://www.aleale.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://www.aleale.org/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://www.aleale.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://www.aleale.org/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:14.792010Z",
-          "bytes": 14091,
-          "sha256": "94921bb4fec71c0a0037ef40d542202926d6f33f10f20b6ddcffe0fc87561050"
+          "checkedAt": "2026-12-29T20:52:30.086570Z",
+          "bytes": 13388,
+          "sha256": "057d552da39267eae4a4999ae2bb4fecfff895b1c57246cce1e98e469700b08d"
         }
       ],
-      "rawCount": 24
+      "rawCount": 23
     },
     {
       "sourceId": "gancio:www.attoppa.it",
       "url": "https://www.attoppa.it",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:11.186988Z",
+      "checkedAt": "2026-12-29T20:52:25.175319Z",
       "state": "failed",
       "rejected": [],
       "receipts": [],
@@ -1275,7 +1267,7 @@
       "sourceId": "gancio:www.bilbi.info",
       "url": "https://www.bilbi.info",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:15.186856Z",
+      "checkedAt": "2026-12-29T20:52:30.656689Z",
       "state": "partial",
       "rejected": [
         {
@@ -1297,29 +1289,29 @@
       ],
       "receipts": [
         {
-          "url": "https://www.bilbi.info/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://www.bilbi.info/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://www.bilbi.info/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://www.bilbi.info/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:15.186856Z",
-          "bytes": 18270,
-          "sha256": "814a863f2ecf2e97e5ef2ab7007ea88fc84f941bf549a4044a2be0e42d8fac7f"
+          "checkedAt": "2026-12-29T20:52:30.656689Z",
+          "bytes": 16952,
+          "sha256": "5903398b983549d5a62247eb496445d71a2e09821d6c0a230be15a83bb46be4d"
         }
       ],
-      "rawCount": 38
+      "rawCount": 35
     },
     {
       "sourceId": "gancio:www.fuorinellanebbia.it",
       "url": "https://www.fuorinellanebbia.it",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:11.881138Z",
+      "checkedAt": "2026-12-29T20:52:26.062943Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://www.fuorinellanebbia.it/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://www.fuorinellanebbia.it/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://www.fuorinellanebbia.it/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://www.fuorinellanebbia.it/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:11.881138Z",
+          "checkedAt": "2026-12-29T20:52:26.062943Z",
           "bytes": 1425,
           "sha256": "b25012645e94d92a048f7d63d7719a1fce0021e9068eff799d42e4056147d50d"
         }
@@ -1330,15 +1322,15 @@
       "sourceId": "gancio:zgz.convoca.la",
       "url": "https://zgz.convoca.la",
       "complete": true,
-      "checkedAt": "2026-12-29T13:43:14.027099Z",
+      "checkedAt": "2026-12-29T20:52:29.122180Z",
       "state": "ok",
       "rejected": [],
       "receipts": [
         {
-          "url": "https://zgz.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
-          "finalUrl": "https://zgz.convoca.la/api/events?start=1797946990&end=1808919790&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "url": "https://zgz.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
+          "finalUrl": "https://zgz.convoca.la/api/events?start=1797972744&end=1808945544&max=500&page=0&show_recurrent=true&show_multidate=true",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:14.027099Z",
+          "checkedAt": "2026-12-29T20:52:29.122180Z",
           "bytes": 5934,
           "sha256": "41b69817c3e6b5a927a865e46813ccc3a616dc88a6fd044d6e7ba2af4bb20f9c"
         }
@@ -1349,7 +1341,7 @@
       "sourceId": "ikuwo",
       "url": "https://ikuwo.de/veranstaltungen/",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:18.520818Z",
+      "checkedAt": "2026-12-29T20:52:35.858908Z",
       "state": "partial",
       "rejected": [],
       "receipts": [
@@ -1357,9 +1349,9 @@
           "url": "https://ikuwo.de/veranstaltungen/",
           "finalUrl": "https://ikuwo.de/veranstaltungen/",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:18.520818Z",
+          "checkedAt": "2026-12-29T20:52:35.858908Z",
           "bytes": 57584,
-          "sha256": "05398670105ce6b3954891551129a5cf30ddd1abf35f2bba84158394b837baf3"
+          "sha256": "284dd8e3e752ce99c9188f352bed1c58ad2335b8b69b68b50b14727f3a5058e3"
         }
       ]
     },
@@ -1367,7 +1359,7 @@
       "sourceId": "radar",
       "url": "https://radar.squat.net/api/1.2/search/events.json",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:18.084971Z",
+      "checkedAt": "2026-12-29T20:52:35.118719Z",
       "state": "failed",
       "rejected": [],
       "receipts": [],
@@ -1377,7 +1369,7 @@
       "sourceId": "zinn",
       "url": "https://www.zinnbookfair.org/",
       "complete": false,
-      "checkedAt": "2026-12-29T13:43:18.274790Z",
+      "checkedAt": "2026-12-29T20:52:35.256080Z",
       "state": "partial",
       "rejected": [],
       "receipts": [
@@ -1385,7 +1377,7 @@
           "url": "https://www.zinnbookfair.org/",
           "finalUrl": "https://www.zinnbookfair.org/",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:18.218726Z",
+          "checkedAt": "2026-12-29T20:52:35.203004Z",
           "bytes": 42394,
           "sha256": "268114c8fca38489818b2f749ffd7376c77c133f17eb507f2bc2eeae352dabd0"
         },
@@ -1393,16 +1385,16 @@
           "url": "https://www.zinnbookfair.org/panels",
           "finalUrl": "https://www.zinnbookfair.org/panels",
           "status": 200,
-          "checkedAt": "2026-12-29T13:43:18.274790Z",
+          "checkedAt": "2026-12-29T20:52:35.256080Z",
           "bytes": 136840,
           "sha256": "0b738631d419ffe5c13fa9d9d7a84704deec3ddd457c7a8763213bb7a7d76855"
         }
       ]
     }
   ],
-  "archiveCount": 2833,
+  "archiveCount": 2801,
   "feedCount": 2093,
-  "scheduledCount": 2740,
+  "scheduledCount": 2708,
   "tombstoneCount": 93,
   "routes": {
     "archive": "events-v2.json",
@@ -1411,7 +1403,7 @@
     "legacyFeed": "events-feed.json"
   },
   "legacy": {
-    "archiveCount": 2740,
+    "archiveCount": 2708,
     "feedCount": 2000,
     "policy": "scheduled-only-no-tombstones"
   },
