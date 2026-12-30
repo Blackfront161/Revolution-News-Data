@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T20:05:27.880Z",
+  "generatedAt": "2026-12-30T06:42:52.675Z",
   "status": "attention",
   "networkChecks": {
     "mode": "sources-and-items",
     "checked": 41,
-    "reachable": 40,
-    "failed": 1,
+    "reachable": 38,
+    "failed": 3,
     "metadataEnriched": 14,
     "sources": {
       "checked": 10,
@@ -88,22 +88,22 @@
     },
     "items": {
       "checked": 16,
-      "reachable": 16,
-      "failed": 0,
+      "reachable": 15,
+      "failed": 1,
       "embedChecked": 15,
       "results": [
         {
           "canonicalId": "vimeo:1257782547",
           "original": {
             "url": "https://vimeo.com/1257782547",
-            "ok": true,
-            "status": 200,
+            "ok": false,
+            "status": 404,
             "finalUrl": "https://vimeo.com/1257782547"
           },
           "embed": {
             "url": "https://player.vimeo.com/video/1257782547?dnt=1",
-            "ok": true,
-            "status": 200,
+            "ok": false,
+            "status": 404,
             "finalUrl": "https://player.vimeo.com/video/1257782547?dnt=1"
           }
         },
@@ -336,7 +336,7 @@
     "acceptedCount": 16,
     "duplicateCount": 0,
     "quotaRemovedCount": 3,
-    "rejectedCount": 11,
+    "rejectedCount": 12,
     "registrySources": 10
   },
   "coverage": {
@@ -384,13 +384,13 @@
   "itemHealth": [
     {
       "canonicalId": "vimeo:1257782547",
-      "originalStatus": "reachable",
-      "embedStatus": "embeddable",
+      "originalStatus": "dead",
+      "embedStatus": "dead",
       "platformStatus": "unknown",
       "playabilityReason": "",
       "ageDays": 1,
       "ageStatus": "current",
-      "status": "healthy"
+      "status": "attention"
     },
     {
       "canonicalId": "peertube:https://kolektiva.media:xq4spBeQoAmvTLryeTasNe",
@@ -398,7 +398,7 @@
       "embedStatus": "embeddable",
       "platformStatus": "OK",
       "playabilityReason": "",
-      "ageDays": 1,
+      "ageDays": 2,
       "ageStatus": "current",
       "status": "healthy"
     },
@@ -408,7 +408,7 @@
       "embedStatus": "not-applicable",
       "platformStatus": "unknown",
       "playabilityReason": "",
-      "ageDays": 1,
+      "ageDays": 2,
       "ageStatus": "current",
       "status": "healthy"
     },
@@ -528,7 +528,7 @@
       "embedStatus": "embeddable",
       "platformStatus": "OK",
       "playabilityReason": "",
-      "ageDays": 2,
+      "ageDays": 3,
       "ageStatus": "current",
       "status": "healthy"
     },
@@ -538,7 +538,7 @@
       "embedStatus": "embeddable",
       "platformStatus": "OK",
       "playabilityReason": "",
-      "ageDays": 2,
+      "ageDays": 3,
       "ageStatus": "current",
       "status": "healthy"
     }
