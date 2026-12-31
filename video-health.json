@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T19:40:42.604Z",
+  "generatedAt": "2026-12-31T06:38:25.362Z",
   "status": "attention",
   "networkChecks": {
     "mode": "sources-and-items",
-    "checked": 40,
+    "checked": 38,
     "reachable": 37,
-    "failed": 3,
+    "failed": 1,
     "metadataEnriched": 14,
     "sources": {
       "checked": 10,
@@ -87,39 +87,24 @@
       ]
     },
     "items": {
-      "checked": 15,
+      "checked": 14,
       "reachable": 14,
-      "failed": 1,
-      "embedChecked": 15,
+      "failed": 0,
+      "embedChecked": 14,
       "results": [
         {
-          "canonicalId": "peertube:https://kolektiva.media:hFsSdoSv3FpeJuGbNpJFyy",
+          "canonicalId": "peertube:https://kolektiva.media:xbUrDyDfci1TpXEdEz2Upj",
           "original": {
-            "url": "https://kolektiva.media/w/hFsSdoSv3FpeJuGbNpJFyy",
+            "url": "https://kolektiva.media/w/xbUrDyDfci1TpXEdEz2Upj",
             "ok": true,
             "status": 200,
-            "finalUrl": "https://kolektiva.media/w/hFsSdoSv3FpeJuGbNpJFyy"
+            "finalUrl": "https://kolektiva.media/w/xbUrDyDfci1TpXEdEz2Upj"
           },
           "embed": {
-            "url": "https://kolektiva.media/videos/embed/hFsSdoSv3FpeJuGbNpJFyy",
+            "url": "https://kolektiva.media/videos/embed/xbUrDyDfci1TpXEdEz2Upj",
             "ok": true,
             "status": 200,
-            "finalUrl": "https://kolektiva.media/videos/embed/hFsSdoSv3FpeJuGbNpJFyy"
-          }
-        },
-        {
-          "canonicalId": "vimeo:1257782547",
-          "original": {
-            "url": "https://vimeo.com/1257782547",
-            "ok": false,
-            "status": 404,
-            "finalUrl": "https://vimeo.com/1257782547"
-          },
-          "embed": {
-            "url": "https://player.vimeo.com/video/1257782547?dnt=1",
-            "ok": false,
-            "status": 404,
-            "finalUrl": "https://player.vimeo.com/video/1257782547?dnt=1"
+            "finalUrl": "https://kolektiva.media/videos/embed/xbUrDyDfci1TpXEdEz2Upj"
           }
         },
         {
@@ -228,18 +213,18 @@
           }
         },
         {
-          "canonicalId": "peertube:https://kolektiva.media:xq4spBeQoAmvTLryeTasNe",
+          "canonicalId": "peertube:https://kolektiva.media:hFsSdoSv3FpeJuGbNpJFyy",
           "original": {
-            "url": "https://kolektiva.media/w/xq4spBeQoAmvTLryeTasNe",
+            "url": "https://kolektiva.media/w/hFsSdoSv3FpeJuGbNpJFyy",
             "ok": true,
             "status": 200,
-            "finalUrl": "https://kolektiva.media/w/xq4spBeQoAmvTLryeTasNe"
+            "finalUrl": "https://kolektiva.media/w/hFsSdoSv3FpeJuGbNpJFyy"
           },
           "embed": {
-            "url": "https://kolektiva.media/videos/embed/xq4spBeQoAmvTLryeTasNe",
+            "url": "https://kolektiva.media/videos/embed/hFsSdoSv3FpeJuGbNpJFyy",
             "ok": true,
             "status": 200,
-            "finalUrl": "https://kolektiva.media/videos/embed/xq4spBeQoAmvTLryeTasNe"
+            "finalUrl": "https://kolektiva.media/videos/embed/hFsSdoSv3FpeJuGbNpJFyy"
           }
         },
         {
@@ -303,29 +288,29 @@
           }
         },
         {
-          "canonicalId": "peertube:https://kolektiva.media:sqbUqryQN3LCQN1zwqtnWc",
+          "canonicalId": "peertube:https://kolektiva.media:aE1RKiRF4WygNbQMTZ6dK5",
           "original": {
-            "url": "https://kolektiva.media/w/sqbUqryQN3LCQN1zwqtnWc",
+            "url": "https://kolektiva.media/w/aE1RKiRF4WygNbQMTZ6dK5",
             "ok": true,
             "status": 200,
-            "finalUrl": "https://kolektiva.media/w/sqbUqryQN3LCQN1zwqtnWc"
+            "finalUrl": "https://kolektiva.media/w/aE1RKiRF4WygNbQMTZ6dK5"
           },
           "embed": {
-            "url": "https://kolektiva.media/videos/embed/sqbUqryQN3LCQN1zwqtnWc",
+            "url": "https://kolektiva.media/videos/embed/aE1RKiRF4WygNbQMTZ6dK5",
             "ok": true,
             "status": 200,
-            "finalUrl": "https://kolektiva.media/videos/embed/sqbUqryQN3LCQN1zwqtnWc"
+            "finalUrl": "https://kolektiva.media/videos/embed/aE1RKiRF4WygNbQMTZ6dK5"
           }
         }
       ]
     }
   },
   "totals": {
-    "candidateCount": 16,
-    "acceptedBeforeQuota": 16,
-    "acceptedCount": 15,
+    "candidateCount": 14,
+    "acceptedBeforeQuota": 14,
+    "acceptedCount": 14,
     "duplicateCount": 0,
-    "quotaRemovedCount": 1,
+    "quotaRemovedCount": 0,
     "rejectedCount": 12,
     "registrySources": 10
   },
@@ -348,15 +333,12 @@
   },
   "byPlatform": {
     "YouTube": 10,
-    "Kolektiva": 4,
-    "Vimeo": 1
+    "Kolektiva": 4
   },
   "byLanguage": {
-    "en": 9,
+    "en": 10,
     "de": 3,
-    "fr": 1,
-    "tl": 1,
-    "und": 1
+    "fr": 1
   },
   "bySource": {
     "kolektiva-media-news": 4,
@@ -366,12 +348,11 @@
     "anarchism-in-america-archive": 1,
     "anarchistische-gemeinschaft-video": 1,
     "david-graeber-archive": 1,
-    "kontrapolis": 1,
     "notre-histoire-anarchism": 1
   },
   "itemHealth": [
     {
-      "canonicalId": "peertube:https://kolektiva.media:hFsSdoSv3FpeJuGbNpJFyy",
+      "canonicalId": "peertube:https://kolektiva.media:xbUrDyDfci1TpXEdEz2Upj",
       "originalStatus": "reachable",
       "embedStatus": "embeddable",
       "platformStatus": "OK",
@@ -379,16 +360,6 @@
       "ageDays": 0,
       "ageStatus": "current",
       "status": "healthy"
-    },
-    {
-      "canonicalId": "vimeo:1257782547",
-      "originalStatus": "dead",
-      "embedStatus": "dead",
-      "platformStatus": "unknown",
-      "playabilityReason": "",
-      "ageDays": 2,
-      "ageStatus": "current",
-      "status": "attention"
     },
     {
       "canonicalId": "youtube:AHGl9a8BcqI",
@@ -461,12 +432,12 @@
       "status": "attention"
     },
     {
-      "canonicalId": "peertube:https://kolektiva.media:xq4spBeQoAmvTLryeTasNe",
+      "canonicalId": "peertube:https://kolektiva.media:hFsSdoSv3FpeJuGbNpJFyy",
       "originalStatus": "reachable",
       "embedStatus": "embeddable",
       "platformStatus": "OK",
       "playabilityReason": "",
-      "ageDays": 2,
+      "ageDays": 1,
       "ageStatus": "current",
       "status": "healthy"
     },
@@ -506,17 +477,17 @@
       "embedStatus": "embeddable",
       "platformStatus": "OK",
       "playabilityReason": "",
-      "ageDays": 3,
+      "ageDays": 4,
       "ageStatus": "current",
       "status": "healthy"
     },
     {
-      "canonicalId": "peertube:https://kolektiva.media:sqbUqryQN3LCQN1zwqtnWc",
+      "canonicalId": "peertube:https://kolektiva.media:aE1RKiRF4WygNbQMTZ6dK5",
       "originalStatus": "reachable",
       "embedStatus": "embeddable",
       "platformStatus": "OK",
       "playabilityReason": "",
-      "ageDays": 5,
+      "ageDays": 13,
       "ageStatus": "current",
       "status": "healthy"
     }
